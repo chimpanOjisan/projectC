@@ -1,0 +1,414 @@
+# =================================================================
+# Markdown＋日本語 タイピング辞書 (words_markdown.yaml - 100問)
+# 議事録・Shiftキー・実戦ドキュメント用辞書です。自由に編集できます！
+# =================================================================
+
+# --- 【見出し・セクション (15問)】 ---
+- word: "# gizi"
+  meaning: "【大見出し】# 議題"
+  category: "見出し"
+
+- word: "# honzitunogidai"
+  meaning: "【大見出し】# 本日の議題"
+  category: "見出し"
+
+- word: "## ketteizikou"
+  meaning: "【中見出し】## 決定事項"
+  category: "見出し"
+
+- word: "## kyoudounissi"
+  meaning: "【中見出し】## 共有事項"
+  category: "見出し"
+
+- word: "### syusseki"
+  meaning: "【小見出し】### 出席者"
+  category: "見出し"
+
+- word: "### kesseki"
+  meaning: "【小見出し】### 欠席者"
+  category: "見出し"
+
+- word: "### zikaikaisai"
+  meaning: "【小見出し】### 次回開催日時"
+  category: "見出し"
+
+- word: "# purozyekuto"
+  meaning: "【大見出し】# プロジェクト進捗"
+  category: "見出し"
+
+- word: "## kadaiitiran"
+  meaning: "【中見出し】## 課題一覧"
+  category: "見出し"
+
+- word: "### situgitoutou"
+  meaning: "【小見出し】### 質疑応答"
+  category: "見出し"
+
+- word: "# souryokukensa"
+  meaning: "【大見出し】# 総括報告"
+  category: "見出し"
+
+- word: "## sinntyokukyouyuu"
+  meaning: "【中見出し】## 進捗共有"
+  category: "見出し"
+
+- word: "### honnzitunogoal"
+  meaning: "【小見出し】### 本日のゴール"
+  category: "見出し"
+
+- word: "#### hosokuzikou"
+  meaning: "【極小見出し】#### 補足事項"
+  category: "見出し"
+
+- word: "# teireikaigi"
+  meaning: "【大見出し】# 定例会議"
+  category: "見出し"
+
+# --- 【リスト・箇条書き (10問)】 ---
+- word: "* tanaka"
+  meaning: "【リスト】* 田中（進行役）"
+  category: "箇条書き"
+
+- word: "* yamada"
+  meaning: "【リスト】* 山田（開発）"
+  category: "箇条書き"
+
+- word: "* satou"
+  meaning: "【リスト】* 佐藤（書記）"
+  category: "箇条書き"
+
+- word: "- suisin"
+  meaning: "【リスト】 - 推進計画"
+  category: "箇条書き"
+
+- word: "- yosan"
+  meaning: "【リスト】 - 予算確保"
+  category: "箇条書き"
+
+- word: "* youken"
+  meaning: "【リスト】* 要件定義の確認"
+  category: "箇条書き"
+
+- word: "* sekkei"
+  meaning: "【リスト】* 設計レビュー完了"
+  category: "箇条書き"
+
+- word: "- tesuto"
+  meaning: "【リスト】 - テスト計画策定"
+  category: "箇条書き"
+
+- word: "* rilease"
+  meaning: "【リスト】* リリース予定日"
+  category: "箇条書き"
+
+- word: "- unyou"
+  meaning: "【リスト】 - 運用体制の整備"
+  category: "箇条書き"
+
+# --- 【TODO・タスク (15問)】 ---
+- word: "- [ ] tasuku"
+  meaning: "【未完了】 - [ ] 未着手タスク"
+  category: "TODO"
+
+- word: "- [ ] mitumori"
+  meaning: "【未完了】 - [ ] 見積書の作成"
+  category: "TODO"
+
+- word: "- [ ] siryou"
+  meaning: "【未完了】 - [ ] 資料共有"
+  category: "TODO"
+
+- word: "- [ ] renraku"
+  meaning: "【未完了】 - [ ] 先方へ連絡"
+  category: "TODO"
+
+- word: "- [ ] kakunin"
+  meaning: "【未完了】 - [ ] 仕様の確認"
+  category: "TODO"
+
+- word: "- [x] kanryou"
+  meaning: "【完了】 - [x] 議事録の送付完了"
+  category: "TODO"
+
+- word: "- [x] syounin"
+  meaning: "【完了】 - [x] 上長承認済み"
+  category: "TODO"
+
+- word: "- [x] kaisou"
+  meaning: "【完了】 - [x] 招待メール送信"
+  category: "TODO"
+
+- word: "- [ ] tesutojisshi"
+  meaning: "【未完了】 - [ ] 単体テスト実施"
+  category: "TODO"
+
+- word: "- [ ] deploy"
+  meaning: "【未完了】 - [ ] 本番デプロイ"
+  category: "TODO"
+
+- word: "- [ ] henhkou"
+  meaning: "【未完了】 - [ ] 設定変更の適用"
+  category: "TODO"
+
+- word: "- [x] ma-zi"
+  meaning: "【完了】 - [x] プルリクのマージ"
+  category: "TODO"
+
+- word: "- [ ] kousin"
+  meaning: "【未完了】 - [ ] ドキュメント更新"
+  category: "TODO"
+
+- word: "- [x] kaikei"
+  meaning: "【完了】 - [x] 経費精算の提出"
+  category: "TODO"
+
+- word: "- [ ] bakkuaxtupu"
+  meaning: "【未完了】 - [ ] バックアップ取得"
+  category: "TODO"
+
+# --- 【太字・強調 (10問)】 ---
+- word: "**zyuuyou**"
+  meaning: "【太字強調】 **重要**"
+  category: "強調"
+
+- word: "**sikyuu**"
+  meaning: "【太字強調】 **至急対応**"
+  category: "強調"
+
+- word: "**hissyu**"
+  meaning: "【太字強調】 **期限厳守**"
+  category: "強調"
+
+- word: "**kettei**"
+  meaning: "【太字強調】 **全会一致で決定**"
+  category: "強調"
+
+- word: "**tyuui**"
+  meaning: "【太字強調】 **取扱注意**"
+  category: "強調"
+
+- word: "**ng**"
+  meaning: "【太字強調】 **今回は見送り(NG)**"
+  category: "強調"
+
+- word: "**ok**"
+  meaning: "【太字強調】 **承認完了(OK)**"
+  category: "強調"
+
+- word: "**gentei**"
+  meaning: "【太字強調】 **社内限定共有**"
+  category: "強調"
+
+- word: "**sakuseityuu**"
+  meaning: "【太字強調】 **ドラフト作成中**"
+  category: "強調"
+
+- word: "**minaosi**"
+  meaning: "【太字強調】 **要再検討**"
+  category: "強調"
+
+# --- 【斜体・取り消し線 (7問)】 ---
+- word: "*hosoku*"
+  meaning: "【イタリック】 *補足事項*"
+  category: "装飾"
+
+- word: "*sannkou*"
+  meaning: "【イタリック】 *参考資料*"
+  category: "装飾"
+
+- word: "*memorandamu*"
+  meaning: "【イタリック】 *覚書*"
+  category: "装飾"
+
+- word: "~~kyannseru~~"
+  meaning: "【取消線】 ~~予定キャンセル~~"
+  category: "装飾"
+
+- word: "~~sakujo~~"
+  meaning: "【取消線】 ~~旧案を削除~~"
+  category: "装飾"
+
+- word: "~~tyuusi~~"
+  meaning: "【取消線】 ~~一旦中断~~"
+  category: "装飾"
+
+- word: "~~kousinmae~~"
+  meaning: "【取消線】 ~~改定前ルール~~"
+  category: "装飾"
+
+# --- 【引用 (8問)】 ---
+- word: "> youbou"
+  meaning: "【引用】 > クライアントからの要望"
+  category: "引用"
+
+- word: "> situmon"
+  meaning: "【引用】 > ユーザーからの質問"
+  category: "引用"
+
+- word: "> kibou"
+  meaning: "【引用】 > 納期の希望は今月末"
+  category: "引用"
+
+- word: "> memo"
+  meaning: "【引用】 > 会議中の口頭メモ"
+  category: "引用"
+
+- word: "> siryoubassui"
+  meaning: "【引用】 > 企画書からの抜粋"
+  category: "引用"
+
+- word: "> kitizyou"
+  meaning: "【引用】 > 規約第3条より引用"
+  category: "引用"
+
+- word: "> tyuukoku"
+  meaning: "【引用】 > セキュリティ警告文"
+  category: "引用"
+
+- word: "> tuuka"
+  meaning: "【引用】 > 審査通過のお知らせ"
+  category: "引用"
+
+# --- 【コード・コマンド (12問)】 ---
+- word: "`npm start`"
+  meaning: "【コード】 `npm start` (起動)"
+  category: "コード"
+
+- word: "`git pull`"
+  meaning: "【コード】 `git pull` (最新取得)"
+  category: "コード"
+
+- word: "`git commit`"
+  meaning: "【コード】 `git commit` (保存)"
+  category: "コード"
+
+- word: "`python main.py`"
+  meaning: "【コード】 `python main.py`"
+  category: "コード"
+
+- word: "`docker compose`"
+  meaning: "【コード】 `docker compose up`"
+  category: "コード"
+
+- word: "`const`"
+  meaning: "【コード】 `const` (定数定義)"
+  category: "コード"
+
+- word: "`let data`"
+  meaning: "【コード】 `let data` (変数)"
+  category: "コード"
+
+- word: "`true`"
+  meaning: "【コード】 `true` (真理値)"
+  category: "コード"
+
+- word: "`false`"
+  meaning: "【コード】 `false` (偽)"
+  category: "コード"
+
+- word: "`id`"
+  meaning: "【コード】 `id` (識別子)"
+  category: "コード"
+
+- word: "`status`"
+  meaning: "【コード】 `status` (状態コード)"
+  category: "コード"
+
+- word: "`return`"
+  meaning: "【コード】 `return` (返却)"
+  category: "コード"
+
+# --- 【表組み・区切り線 (8問)】 ---
+- word: "| namae |"
+  meaning: "【テーブル列】 | 氏名 |"
+  category: "テーブル"
+
+- word: "| tantou |"
+  meaning: "【テーブル列】 | 担当業務 |"
+  category: "テーブル"
+
+- word: "| kigen |"
+  meaning: "【テーブル列】 | 完了期限 |"
+  category: "テーブル"
+
+- word: "| zyoutai |"
+  meaning: "【テーブル列】 | 進捗状況 |"
+  category: "テーブル"
+
+- word: "| --- |"
+  meaning: "【テーブル区切り】 | --- |"
+  category: "テーブル"
+
+- word: "| :---: |"
+  meaning: "【テーブル中央揃え】 | :---: |"
+  category: "テーブル"
+
+- word: "---"
+  meaning: "【水平線・区切り】 ---"
+  category: "区切り"
+
+- word: "***"
+  meaning: "【水平区切り線】 ***"
+  category: "区切り"
+
+# --- 【リンク (5問)】 ---
+- word: "[gizi](url)"
+  meaning: "【リンク】 [議事録フォルダ](url)"
+  category: "リンク"
+
+- word: "[siryou](url)"
+  meaning: "【リンク】 [提出資料](url)"
+  category: "リンク"
+
+- word: "[github](url)"
+  meaning: "【リンク】 [リポジトリ](url)"
+  category: "リンク"
+
+- word: "[figma](url)"
+  meaning: "【リンク】 [デザイン確認](url)"
+  category: "リンク"
+
+- word: "[notion](url)"
+  meaning: "【リンク】 [社内Wiki](url)"
+  category: "リンク"
+
+# --- 【実践フレーズ (10問)】 ---
+- word: "# kettei: a an"
+  meaning: "【議事録】 # 決定: A案を採用"
+  category: "実践"
+
+- word: "* jikai: raisyuu"
+  meaning: "【議事録】 * 次回: 来週水曜10時"
+  category: "実践"
+
+- word: "> gizi: sakuseityuu"
+  meaning: "【議事録】 > 議事録: 本日中送付"
+  category: "実践"
+
+- word: "- [ ] tanaka: teisyutu"
+  meaning: "【議事録】 - [ ] 田中: 資料提出"
+  category: "実践"
+
+- word: "- [ ] satou: kakunin"
+  meaning: "【議事録】 - [ ] 佐藤: 契約書確認"
+  category: "実践"
+
+- word: "- [ ] yamada: koukai"
+  meaning: "【議事録】 - [ ] 山田: 本番公開"
+  category: "実践"
+
+- word: "## go-i: kanryou"
+  meaning: "【議事録】 ## 合意: 全体合意完了"
+  category: "実践"
+
+- word: "### kousin: kanryou"
+  meaning: "【議事録】 ### 更新: 作業完了"
+  category: "実践"
+
+- word: "**horyuu: yosanmati**"
+  meaning: "【議事録】 **保留: 予算承認待ち**"
+  category: "実践"
+
+- word: "* kaisai: onrain"
+  meaning: "【議事録】 * 開催形式: オンライン"
+  category: "実践"

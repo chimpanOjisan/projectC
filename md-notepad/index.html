@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline Markdown Notepad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- ヘッダー -->
+    <header class="app-header">
+      <div class="header-left">
+        <span class="app-logo" title="完全オフラインMarkdownメモ帳">📝 MDメモ</span>
+        <div class="file-meta-group">
+          <input
+            type="text"
+            id="fileNameInput"
+            class="file-name-input"
+            value="untitled"
+            aria-label="ファイル名"
+            title="保存時のファイル名（拡張子なし）"
+          >
+          <select id="fileExtSelect" class="file-ext-select" aria-label="ファイル形式" title="保存時のファイル形式 (.md / .txt)">
+            <option value=".md">.md</option>
+            <option value=".txt">.txt</option>
+          </select>
+          <span id="dirtyIndicator" class="dirty-indicator hidden" title="未保存の変更があります">●</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <input type="file" id="fileInput" accept=".md,.markdown,.txt,text/markdown,text/plain" hidden>
+        <input type="file" id="yamlFileInput" accept=".yaml,.yml,text/yaml,text/plain" hidden>
+
+        <button id="openBtn" class="btn" title="ローカルの .md / .txt ファイルを開く (Ctrl+O)">📂 開く</button>
+        <button id="saveBtn" class="btn btn-primary" title="現在のタブをダウンロード保存 (Ctrl+S)">💾 保存</button>
+
+        <div class="divider"></div>
+
+        <button id="toggleModeBtn" class="btn btn-mode" title="編集 / プレビュー切替 (Ctrl+Shift+V)">
+          <span id="modeIcon">👁️</span>
+          <span id="modeLabel">プレビュー</span>
+        </button>
+
+        <button id="yamlBtn" class="btn" title="YAMLで独自記法・定型ボタンを追加・編集">⚙️ YAML拡張</button>
+        <button id="themeBtn" class="btn btn-icon" title="ライト / ダークモード切替" aria-label="テーマ切替">🌙</button>
+      </div>
+    </header>
+
+    <!-- VS Code風 内部ドキュメントタブバー -->
+    <div class="tab-bar" id="tabBar">
+      <div class="tabs-list" id="tabsList"></div>
+      <button id="newTabBtn" class="new-tab-btn" title="新しいタブを作成 (Alt+N / Ctrl+N)">＋</button>
+    </div>
+
+    <!-- 書式ツールバー -->
+    <div class="toolbar" id="toolbar">
+      <button class="tool-btn" data-action="h1" title="見出し1">H1</button>
+      <button class="tool-btn" data-action="h2" title="見出し2">H2</button>
+      <button class="tool-btn" data-action="h3" title="見出し3">H3</button>
+      <span class="tool-sep"></span>
+      <button class="tool-btn" data-action="bold" title="太字 (Ctrl+B)"><b>B</b></button>
+      <button class="tool-btn" data-action="italic" title="斜体 (Ctrl+I)"><i>I</i></button>
+      <button class="tool-btn" data-action="strike" title="打ち消し線"><s>S</s></button>
+      <button class="tool-btn" data-action="code" title="インラインコード">&lt;/&gt;</button>
+      <span class="tool-sep"></span>
+      <button class="tool-btn" data-action="ul" title="箇条書きリスト">• リスト</button>
+      <button class="tool-btn" data-action="ol" title="番号付きリスト">1. リスト</button>
+      <button class="tool-btn" data-action="task" title="チェックリスト">☑ タスク</button>
+      <button class="tool-btn" data-action="quote" title="引用">❝ 引用</button>
+      <span class="tool-sep"></span>
+      <button class="tool-btn" data-action="table" title="表 (テーブル) を挿入">▦ 表</button>
+      <button class="tool-btn" data-action="codeblock" title="コードブロック">{ } コード</button>
+      <button class="tool-btn" data-action="hr" title="区切り線">― 線</button>
+      <button class="tool-btn" data-action="link" title="リンク">🔗 リンク</button>
+      <!-- YAMLで追加されたカスタムボタンが入る領域 -->
+      <span id="customToolbarContainer" class="custom-toolbar-container"></span>
+    </div>
+
+    <!-- メインコンテンツ -->
+    <main class="main-area">
+      <!-- ソース編集モード -->
+      <textarea
+        id="editor"
+        class="editor-pane"
+        spellcheck="false"
+        placeholder="ここにMarkdownまたはテキストを入力してください...&#10;&#10;・Ctrl + Shift + V でプレビュー表示に切り替えできます&#10;・プレビュー画面でもクリックして直接編集できます&#10;・上部の「＋」ボタン（または Alt+N）で新しいタブを追加できます&#10;・手元の .md / .txt ファイルを画面にドラッグ＆ドロップして開けます"
+      ></textarea>
+
+      <!-- プレビュー（兼 直接編集）モード -->
+      <div id="previewWrapper" class="preview-wrapper hidden">
+        <div class="preview-banner">
+          <span>👁️ プレビューモード（文字をクリックして直接編集できます / チェックボックスも操作可能）</span>
+          <span class="shortcut-hint">Ctrl + Shift + V でソース編集へ戻る</span>
+        </div>
+        <div
+          id="preview"
+          class="preview-pane markdown-body"
+          contenteditable="true"
+          spellcheck="false"
+        ></div>
+      </div>
+
+      <!-- ドラッグ＆ドロップ用オーバーレイ -->
+      <div id="dropOverlay" class="drop-overlay hidden">
+        <div class="drop-message">📂 ここに .md / .txt ファイルをドロップして開く</div>
+      </div>
+    </main>
+
+    <!-- ステータスバー -->
+    <footer class="status-bar">
+      <div class="status-left">
+        <span id="statusMode">モード: ソース編集</span>
+        <span class="status-sep">|</span>
+        <span id="charCount">0 文字</span>
+        <span class="status-sep">|</span>
+        <span id="lineCount">1 行</span>
+      </div>
+      <div class="status-right">
+        <span>通信なし・メモリ内のみ</span>
+        <span class="status-sep">|</span>
+        <span>Ctrl+Shift+V: プレビュー切替 / Alt+N: 新規タブ / Ctrl+S: 保存</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- YAML拡張設定モーダル -->
+  <div id="yamlModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="yamlModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="yamlModalTitle">⚙️ YAMLカスタム記法・ボタン設定</h2>
+        <button id="closeYamlModalBtn" class="modal-close-btn" title="閉じる">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          YAML形式で<strong>ツールバーの定型ボタン（snippets）</strong>や<strong>独自の変換ルール（rules）</strong>を追加できます。<br>
+          手元の <code>.yaml</code> ファイルを読み込むか、下のテキストを直接編集して「適用する」を押してください。
+        </p>
+        <div class="yaml-actions-top">
+          <button id="loadYamlFileBtn" class="btn">📂 YAMLファイルを読み込む</button>
+          <button id="downloadYamlBtn" class="btn">💾 このYAMLを保存</button>
+          <button id="resetYamlBtn" class="btn">↺ 初期サンプルに戻す</button>
+        </div>
+        <textarea id="yamlEditor" class="yaml-editor" spellcheck="false"></textarea>
+        <div id="yamlStatus" class="yaml-status"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="cancelYamlBtn" class="btn">キャンセル</button>
+        <button id="applyYamlBtn" class="btn btn-primary">✓ 適用する</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
