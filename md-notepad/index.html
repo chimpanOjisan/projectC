@@ -91,7 +91,7 @@
       <!-- プレビュー（兼 直接編集）モード -->
       <div id="previewWrapper" class="preview-wrapper hidden">
         <div class="preview-banner">
-          <span>👁️ プレビューモード（文字をクリックして直接編集できます / チェックボックスも操作可能）</span>
+          <span>👁️ プレビューモード（Googleドキュメント風に直接編集・# や - などの自動変換に対応）</span>
           <span class="shortcut-hint">Ctrl + Shift + V でソース編集へ戻る</span>
         </div>
         <div
@@ -100,6 +100,15 @@
           contenteditable="true"
           spellcheck="false"
         ></div>
+        <!-- テキスト選択時のフローティングミニメニュー -->
+        <div id="floatingMenu" class="floating-menu hidden" role="toolbar" aria-label="書式メニュー">
+          <button type="button" class="float-btn" data-action="bold" title="太字"><b>B</b></button>
+          <button type="button" class="float-btn" data-action="italic" title="斜体"><i>I</i></button>
+          <button type="button" class="float-btn" data-action="strike" title="打ち消し"><s>S</s></button>
+          <button type="button" class="float-btn" data-action="code" title="コード">&lt;/&gt;</button>
+          <button type="button" class="float-btn" data-action="mark" title="黄色マーカー">🖍</button>
+          <button type="button" class="float-btn" data-action="link" title="リンク">🔗</button>
+        </div>
       </div>
 
       <!-- ドラッグ＆ドロップ用オーバーレイ -->

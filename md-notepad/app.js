@@ -37,6 +37,7 @@ rules:
   const editor = document.getElementById('editor');
   const previewWrapper = document.getElementById('previewWrapper');
   const preview = document.getElementById('preview');
+  const floatingMenu = document.getElementById('floatingMenu');
   const tabsList = document.getElementById('tabsList');
   const newTabBtn = document.getElementById('newTabBtn');
   const fileNameInput = document.getElementById('fileNameInput');
@@ -759,6 +760,16 @@ rules:
           document.execCommand('insertHTML', false, `<code>${escapeHtml(txt || 'code')}</code>`);
           break;
         }
+        case 'mark': {
+          const sel = window.getSelection();
+          const txt = sel ? sel.toString() : 'ハイライト';
+          document.execCommand(
+            'insertHTML',
+            false,
+            `<mark class="custom-mark" data-md-wrap="==">${escapeHtml(txt || 'ハイライト')}</mark>`
+          );
+          break;
+        }
         case 'task':
           document.execCommand(
             'insertHTML',
@@ -898,9 +909,393 @@ rules:
     }
   });
 
-  // プレビュー直接編集のイベント
-  preview.addEventListener('input', () => {
+  // プレビュー直接編集（Googleドキュメント風オートフォーマット＆操作）
+  let isPreviewComposing = false;
+
+  function placeCaretAtStart(el) {
+    const sel = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    range.collapse(true);
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+
+  function placeCaretAfterNode(node) {
+    const sel = window.getSelection();
+    const range = document.createRange();
+    range.setStartAfter(node);
+    range.collapse(true);
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+
+  function getCurrentBlockInPreview() {
+    const sel = window.getSelection();
+    if (!sel || sel.rangeCount === 0) return null;
+    let node = sel.anchorNode;
+    if (!node || !preview.contains(node)) return null;
+    if (node.nodeType === Node.TEXT_NODE) node = node.parentElement;
+
+    while (node && node !== preview) {
+      const tag = node.tagName ? node.tagName.toLowerCase() : '';
+      if (['p', 'div', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'li', 'blockquote'].includes(tag)) {
+        return node;
+      }
+      node = node.parentElement;
+    }
+    return null;
+  }
+
+  function isCaretAtBlockStart(block) {
+    const sel = window.getSelection();
+    if (!sel || !sel.isCollapsed || sel.rangeCount === 0) return false;
+    const range = sel.getRangeAt(0);
+    const preRange = document.createRange();
+    preRange.selectNodeContents(block);
+    preRange.setEnd(range.startContainer, range.startOffset);
+    return preRange.toString().length === 0;
+  }
+
+  function tryAutoFormatInline() {
+    const sel = window.getSelection();
+    if (!sel || !sel.isCollapsed || sel.rangeCount === 0) return false;
+    const range = sel.getRangeAt(0);
+    const node = range.startContainer;
+    if (node.nodeType !== Node.TEXT_NODE) return false;
+    if (node.parentElement && node.parentElement.closest('pre, code')) return false;
+
+    const offset = range.startOffset;
+    const before = node.nodeValue.slice(0, offset);
+    const after = node.nodeValue.slice(offset);
+
+    const patterns = [
+      { regex: /\*\*([^*\n]+)\*\*$/, create: (txt) => { const el = document.createElement('strong'); el.textContent = txt; return el; } },
+      { regex: /~~([^~\n]+)~~$/, create: (txt) => { const el = document.createElement('del'); el.textContent = txt; return el; } },
+      { regex: /`([^`\n]+)`$/, create: (txt) => { const el = document.createElement('code'); el.textContent = txt; return el; } },
+      {
+        regex: /==([^=\n]+)==$/,
+        create: (txt) => {
+          const el = document.createElement('mark');
+          el.className = 'custom-mark';
+          el.dataset.mdWrap = '==';
+          el.textContent = txt;
+          return el;
+        }
+      }
+    ];
+
+    for (const p of patterns) {
+      const m = before.match(p.regex);
+      if (m) {
+        const prefixText = before.slice(0, m.index);
+        const parent = node.parentNode;
+        const formattedEl = p.create(m[1]);
+        const afterTextNode = document.createTextNode(after || '\u00A0');
+
+        if (prefixText) {
+          parent.insertBefore(document.createTextNode(prefixText), node);
+        }
+        parent.insertBefore(formattedEl, node);
+        parent.insertBefore(afterTextNode, node);
+        parent.removeChild(node);
+
+        // 変換後の要素の直後にカーソルを置く
+        const newRange = document.createRange();
+        if (after) {
+          newRange.setStart(afterTextNode, 0);
+        } else {
+          newRange.setStart(afterTextNode, 1);
+        }
+        newRange.collapse(true);
+        sel.removeAllRanges();
+        sel.addRange(newRange);
+        return true;
+      }
+    }
+    return false;
+  }
+
+  function tryAutoFormatBlock() {
+    const block = getCurrentBlockInPreview();
+    if (!block) return false;
+    const tag = block.tagName.toLowerCase();
+    if (tag !== 'p' && tag !== 'div') return false;
+
+    const rawText = (block.textContent || '').replace(/\u00A0/g, ' ');
+
+    // 見出し # ～ ####
+    const headingMatch = rawText.match(/^(#{1,4})\s(.*)$/);
+    if (headingMatch && rawText.startsWith(`${headingMatch[1]} `)) {
+      const level = headingMatch[1].length;
+      const rest = headingMatch[2];
+      const h = document.createElement(`h${level}`);
+      if (rest) {
+        h.textContent = rest;
+      } else {
+        h.innerHTML = '<br>';
+      }
+      block.replaceWith(h);
+      placeCaretAtStart(h);
+      return true;
+    }
+
+    // チェックリスト []  / [ ]  / - []  / - [ ] 
+    const taskMatch = rawText.match(/^(?:-\s*)?\[\s?\]\s(.*)$/);
+    if (taskMatch) {
+      const ul = document.createElement('ul');
+      const li = document.createElement('li');
+      li.className = 'task-item';
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      const span = document.createElement('span');
+      if (taskMatch[1]) {
+        span.textContent = taskMatch[1];
+      } else {
+        span.innerHTML = '<br>';
+      }
+      li.appendChild(cb);
+      li.appendChild(span);
+      ul.appendChild(li);
+      block.replaceWith(ul);
+      placeCaretAtStart(span);
+      return true;
+    }
+
+    // 箇条書き -  / * 
+    const ulMatch = rawText.match(/^[-*+]\s(.*)$/);
+    if (ulMatch) {
+      const ul = document.createElement('ul');
+      const li = document.createElement('li');
+      if (ulMatch[1]) {
+        li.textContent = ulMatch[1];
+      } else {
+        li.innerHTML = '<br>';
+      }
+      ul.appendChild(li);
+      block.replaceWith(ul);
+      placeCaretAtStart(li);
+      return true;
+    }
+
+    // 番号付きリスト 1. 
+    const olMatch = rawText.match(/^1\.\s(.*)$/);
+    if (olMatch) {
+      const ol = document.createElement('ol');
+      const li = document.createElement('li');
+      if (olMatch[1]) {
+        li.textContent = olMatch[1];
+      } else {
+        li.innerHTML = '<br>';
+      }
+      ol.appendChild(li);
+      block.replaceWith(ol);
+      placeCaretAtStart(li);
+      return true;
+    }
+
+    // 引用 > 
+    const quoteMatch = rawText.match(/^>\s(.*)$/);
+    if (quoteMatch) {
+      const bq = document.createElement('blockquote');
+      const p = document.createElement('p');
+      if (quoteMatch[1]) {
+        p.textContent = quoteMatch[1];
+      } else {
+        p.innerHTML = '<br>';
+      }
+      bq.appendChild(p);
+      block.replaceWith(bq);
+      placeCaretAtStart(p);
+      return true;
+    }
+
+    // 区切り線 ---
+    if (rawText.trim() === '---') {
+      const hr = document.createElement('hr');
+      const nextP = document.createElement('p');
+      nextP.innerHTML = '<br>';
+      block.replaceWith(hr);
+      hr.insertAdjacentElement('afterend', nextP);
+      placeCaretAtStart(nextP);
+      return true;
+    }
+
+    return false;
+  }
+
+  function updateFloatingMenu() {
+    const tab = getActiveTab();
+    if (!tab || tab.mode !== 'preview') {
+      floatingMenu.classList.add('hidden');
+      return;
+    }
+    const sel = window.getSelection();
+    if (!sel || sel.isCollapsed || sel.rangeCount === 0 || !sel.toString().trim()) {
+      floatingMenu.classList.add('hidden');
+      return;
+    }
+    const range = sel.getRangeAt(0);
+    if (!preview.contains(range.commonAncestorContainer)) {
+      floatingMenu.classList.add('hidden');
+      return;
+    }
+
+    const rect = range.getBoundingClientRect();
+    const wrapperRect = previewWrapper.getBoundingClientRect();
+    const top = Math.max(8, rect.top - wrapperRect.top - 42);
+    const left = Math.min(Math.max(90, rect.left - wrapperRect.left + rect.width / 2), wrapperRect.width - 90);
+
+    floatingMenu.style.top = `${top}px`;
+    floatingMenu.style.left = `${left}px`;
+    floatingMenu.classList.remove('hidden');
+  }
+
+  preview.addEventListener('compositionstart', () => {
+    isPreviewComposing = true;
+  });
+
+  preview.addEventListener('compositionend', () => {
+    isPreviewComposing = false;
+    tryAutoFormatBlock();
+    tryAutoFormatInline();
     syncPreviewToSource();
+  });
+
+  preview.addEventListener('keydown', (e) => {
+    if (isPreviewComposing || e.isComposing) return;
+    const block = getCurrentBlockInPreview();
+    if (!block) return;
+
+    const tag = block.tagName.toLowerCase();
+
+    // Enterキーの自然な制御
+    if (e.key === 'Enter' && !e.shiftKey) {
+      // タスクリスト内のEnter
+      if (tag === 'li' && block.classList.contains('task-item')) {
+        e.preventDefault();
+        const span = block.querySelector('span');
+        const text = (span ? span.textContent : block.textContent || '').trim();
+        const list = block.parentElement;
+
+        if (!text) {
+          // 空のタスクでEnter -> リストを抜けて通常段落へ
+          const p = document.createElement('p');
+          p.innerHTML = '<br>';
+          if (list.children.length <= 1) {
+            list.replaceWith(p);
+          } else {
+            block.remove();
+            list.insertAdjacentElement('afterend', p);
+          }
+          placeCaretAtStart(p);
+        } else {
+          // 次のチェックリスト項目を追加
+          const newLi = document.createElement('li');
+          newLi.className = 'task-item';
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          const newSpan = document.createElement('span');
+          newSpan.innerHTML = '<br>';
+          newLi.appendChild(cb);
+          newLi.appendChild(newSpan);
+          block.insertAdjacentElement('afterend', newLi);
+          placeCaretAtStart(newSpan);
+        }
+        syncPreviewToSource();
+        return;
+      }
+
+      // 見出しの末尾でEnter -> 次の行を通常の段落 <p> にする
+      if (/^h[1-6]$/.test(tag)) {
+        const sel = window.getSelection();
+        if (sel && sel.isCollapsed) {
+          const range = sel.getRangeAt(0);
+          const postRange = document.createRange();
+          postRange.selectNodeContents(block);
+          postRange.setStart(range.endContainer, range.endOffset);
+          if (postRange.toString().length === 0) {
+            e.preventDefault();
+            const p = document.createElement('p');
+            p.innerHTML = '<br>';
+            block.insertAdjacentElement('afterend', p);
+            placeCaretAtStart(p);
+            syncPreviewToSource();
+            return;
+          }
+        }
+      }
+
+      // 引用内の空行でEnter -> 引用を抜ける
+      const bq = block.closest('blockquote');
+      if (bq && (block.textContent || '').trim() === '') {
+        e.preventDefault();
+        const p = document.createElement('p');
+        p.innerHTML = '<br>';
+        if (bq.children.length <= 1) {
+          bq.replaceWith(p);
+        } else {
+          block.remove();
+          bq.insertAdjacentElement('afterend', p);
+        }
+        placeCaretAtStart(p);
+        syncPreviewToSource();
+        return;
+      }
+    }
+
+    // Backspace: ブロック先頭で押したら見出し・引用を通常の段落へ戻す
+    if (e.key === 'Backspace' && isCaretAtBlockStart(block)) {
+      if (/^h[1-6]$/.test(tag)) {
+        e.preventDefault();
+        const p = document.createElement('p');
+        p.innerHTML = block.innerHTML || '<br>';
+        block.replaceWith(p);
+        placeCaretAtStart(p);
+        syncPreviewToSource();
+        return;
+      }
+
+      const bq = block.closest('blockquote');
+      if (bq && block === bq.firstElementChild) {
+        e.preventDefault();
+        const p = document.createElement('p');
+        p.innerHTML = block.innerHTML || '<br>';
+        if (bq.children.length <= 1) {
+          bq.replaceWith(p);
+        } else {
+          block.remove();
+          bq.insertAdjacentElement('beforebegin', p);
+        }
+        placeCaretAtStart(p);
+        syncPreviewToSource();
+      }
+    }
+  });
+
+  preview.addEventListener('input', () => {
+    if (!isPreviewComposing) {
+      tryAutoFormatBlock();
+      tryAutoFormatInline();
+    }
+    syncPreviewToSource();
+  });
+
+  preview.addEventListener('mouseup', () => setTimeout(updateFloatingMenu, 10));
+  preview.addEventListener('keyup', () => setTimeout(updateFloatingMenu, 10));
+  preview.addEventListener('blur', () => {
+    setTimeout(() => floatingMenu.classList.add('hidden'), 150);
+  });
+
+  floatingMenu.addEventListener('mousedown', (e) => {
+    e.preventDefault(); // 選択範囲を解除しない
+  });
+
+  floatingMenu.addEventListener('click', (e) => {
+    const btn = e.target.closest('.float-btn[data-action]');
+    if (!btn) return;
+    handleToolbarAction(btn.dataset.action);
+    floatingMenu.classList.add('hidden');
   });
 
   preview.addEventListener('change', (e) => {
