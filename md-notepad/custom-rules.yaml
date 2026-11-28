@@ -1,0 +1,24 @@
+# Offline Markdown Notepad 用 カスタムYAML設定サンプル
+# 画面右上の「⚙️ YAML拡張」から読み込むか、内容を編集して「適用する」を押してください。
+
+snippets:
+  - label: "★重要"
+    insert: "> **【重要】** "
+  - label: "マーカー"
+    insert: "==ハイライト=="
+  - label: "日報枠"
+    insert: "## 本日の作業\n- [ ] タスク1\n- [ ] タスク2\n\n## メモ\n"
+
+rules:
+  - name: "黄色マーカー"
+    pattern: "==(.+?)=="
+    html: '<mark class="custom-mark" data-md-wrap="==">$1</mark>'
+  - name: "重要バッジ"
+    pattern: "\\[重要\\]"
+    html: '<span class="custom-badge-red" data-md-raw="[重要]">重要</span>'
+  - name: "確認バッジ"
+    pattern: "\\[確認\\]"
+    html: '<span class="custom-badge-blue" data-md-raw="[確認]">確認</span>'
+  - name: "完了バッジ"
+    pattern: "\\[完了\\]"
+    html: '<span class="custom-badge-green" data-md-raw="[完了]">完了</span>'

@@ -1,0 +1,2527 @@
+# =================================================================
+# Git & Antigravity エンジニア必須英単語＋和訳タイピング辞書 (500語)
+# メモ帳やエディタで自由に単語を追加・編集できます！
+# =================================================================
+
+# --- 【Antigravity 設定画面 (Settings / UI)】 ---
+- word: "settings"
+  meaning: "設定画面"
+  roma: "setteigamen"
+  category: "Antigravity UI"
+
+- word: "general"
+  meaning: "一般設定"
+  roma: "ippansettei"
+  category: "Antigravity UI"
+
+- word: "application"
+  meaning: "アプリケーション"
+  roma: "apurike-syon"
+  category: "Antigravity UI"
+
+- word: "appearance"
+  meaning: "外観テーマ設定"
+  roma: "gaikante-masettei"
+  category: "Antigravity UI"
+
+- word: "models"
+  meaning: "AIモデル選択"
+  roma: "e-aimoderusentaku"
+  category: "Antigravity UI"
+
+- word: "projects"
+  meaning: "プロジェクト一覧"
+  roma: "purozyekutoitiran"
+  category: "Antigravity UI"
+
+- word: "conversations"
+  meaning: "会話履歴一覧"
+  roma: "kaiwarirekiitiran"
+  category: "Antigravity UI"
+
+- word: "shortcuts"
+  meaning: "ショートカットキー"
+  roma: "syo-tokattoki-"
+  category: "Antigravity UI"
+
+- word: "provide feedback"
+  meaning: "フィードバック送信"
+  roma: "fi-dobakkusousin"
+  category: "Antigravity UI"
+
+- word: "execution"
+  meaning: "実行制御"
+  roma: "zikkouseigyo"
+  category: "Antigravity UI"
+
+- word: "queued messages"
+  meaning: "待機中メッセージ"
+  roma: "taikityuumesse-zi"
+  category: "Antigravity UI"
+
+- word: "queue"
+  meaning: "キュー待機列"
+  roma: "kyu-taikiretu"
+  category: "Antigravity UI"
+
+- word: "send immediately"
+  meaning: "即時送信する"
+  roma: "sokuzisousinsuru"
+  category: "Antigravity UI"
+
+- word: "follow up messages"
+  meaning: "追加フォローメッセージ"
+  roma: "tuikaforomesse-zi"
+  category: "Antigravity UI"
+
+- word: "global permissions"
+  meaning: "グローバル権限設定"
+  roma: "guro-barukengensettei"
+  category: "Antigravity UI"
+
+- word: "security preset"
+  meaning: "セキュリティ設定"
+  roma: "sekyuritexisettei"
+  category: "Antigravity UI"
+
+- word: "turbo mode"
+  meaning: "ターボ高速モード"
+  roma: "ta-bokousokumo-do"
+  category: "Antigravity UI"
+
+- word: "tool permissions"
+  meaning: "ツール実行権限"
+  roma: "tu-ruzikkoukengen"
+  category: "Antigravity UI"
+
+- word: "modify permissions"
+  meaning: "権限を変更する"
+  roma: "kengenwohenkousuru"
+  category: "Antigravity UI"
+
+- word: "file terminal mcp"
+  meaning: "ファイルと端末とMCP"
+  roma: "fairutotanmattomusi-pi-"
+  category: "Antigravity UI"
+
+- word: "agent behavior"
+  meaning: "エージェントの挙動"
+  roma: "e-zyentonokyodou"
+  category: "Antigravity UI"
+
+- word: "plan review policy"
+  meaning: "計画レビュー方針"
+  roma: "keikakurebyu-housin"
+  category: "Antigravity UI"
+
+- word: "always ask"
+  meaning: "常に確認する"
+  roma: "tuneni kakuninsuru"
+  category: "Antigravity UI"
+
+- word: "generate a plan"
+  meaning: "計画書を生成する"
+  roma: "keikakusyowoseiseisuru"
+  category: "Antigravity UI"
+
+- word: "network permissions"
+  meaning: "ネットワーク通信権限"
+  roma: "nettowa-kutuusinkengen"
+  category: "Antigravity UI"
+
+- word: "network access rules"
+  meaning: "アクセス許可ルール"
+  roma: "akusesukyokaruru"
+  category: "Antigravity UI"
+
+- word: "allowed urls"
+  meaning: "アクセス許可アドレス"
+  roma: "akusesukyokaadoresu"
+  category: "Antigravity UI"
+
+- word: "denied urls"
+  meaning: "アクセス拒否アドレス"
+  roma: "akusesukyohiadoresu"
+  category: "Antigravity UI"
+
+- word: "configure"
+  meaning: "設定変更する"
+  roma: "setteihenkousuru"
+  category: "Antigravity UI"
+
+- word: "delivery"
+  meaning: "メッセージ配信"
+  roma: "messe-zidaihsin"
+  category: "Antigravity UI"
+
+- word: "controls"
+  meaning: "操作管理する"
+  roma: "sousakanrisuru"
+  category: "Antigravity UI"
+
+- word: "documents"
+  meaning: "ドキュメント設計書"
+  roma: "dokyumentosekkeisyo"
+  category: "Antigravity UI"
+
+# --- 【AI & Antigravity 機能・用語】 ---
+- word: "agent"
+  meaning: "自律動作AIエージェント"
+  roma: "ziryitudousoue-zyento"
+  category: "AI & Antigravity"
+
+- word: "subagent"
+  meaning: "サブエージェント"
+  roma: "sabue-zyento"
+  category: "AI & Antigravity"
+
+- word: "prompt"
+  meaning: "プロンプト指示文"
+  roma: "puronputosizibun"
+  category: "AI & Antigravity"
+
+- word: "context"
+  meaning: "文脈前後の状況"
+  roma: "bunmyakuzengonokyoukyou"
+  category: "AI & Antigravity"
+
+- word: "token"
+  meaning: "トークン計算単位"
+  roma: "to-kunkéisantani"
+  category: "AI & Antigravity"
+
+- word: "artifact"
+  meaning: "成果物ドキュメント"
+  roma: "seikabutudokyumento"
+  category: "AI & Antigravity"
+
+- word: "slash command"
+  meaning: "スラッシュコマンド"
+  roma: "surassyukomando"
+  category: "AI & Antigravity"
+
+- word: "system prompt"
+  meaning: "システム前提指示"
+  roma: "sisutemuzenteisizi"
+  category: "AI & Antigravity"
+
+- word: "temperature"
+  meaning: "創造性の温度設定"
+  roma: "souzouseinoondosettei"
+  category: "AI & Antigravity"
+
+- word: "reasoning"
+  meaning: "推論と思考プロセス"
+  roma: "suirontosikoupurosesu"
+  category: "AI & Antigravity"
+
+- word: "hallucination"
+  meaning: "事実誤認ハルシネーション"
+  roma: "zizitugoninn"
+  category: "AI & Antigravity"
+
+- word: "embedding"
+  meaning: "意味のベクトル埋め込み"
+  roma: "iminobekutoruumekomi"
+  category: "AI & Antigravity"
+
+- word: "vector database"
+  meaning: "ベクトルデータベース"
+  roma: "bekutorude-tabe-su"
+  category: "AI & Antigravity"
+
+- word: "mcp server"
+  meaning: "モデル連携プロトコル"
+  roma: "moderurenkeipurotokoru"
+  category: "AI & Antigravity"
+
+- word: "sidecar"
+  meaning: "補助プロセスサイドカー"
+  roma: "hozyopurosesusaidoka-"
+  category: "AI & Antigravity"
+
+- word: "stream output"
+  meaning: "逐次ストリーム出力"
+  roma: "tikizisutori-musyuturyoku"
+  category: "AI & Antigravity"
+
+- word: "completion"
+  meaning: "生成補完テキスト"
+  roma: "seiseihokantekisuto"
+  category: "AI & Antigravity"
+
+- word: "rules"
+  meaning: "動作規則ルール"
+  roma: "dousakisikururu"
+  category: "AI & Antigravity"
+
+- word: "skills"
+  meaning: "特殊技能スキル"
+  roma: "tokusyuginousukiru"
+  category: "AI & Antigravity"
+
+- word: "hooks"
+  meaning: "イベント監視フック"
+  roma: "ibentokansifukku"
+  category: "AI & Antigravity"
+
+- word: "workspace"
+  meaning: "作業領域ワークスペース"
+  roma: "sagyouryouikiwa-kusupe-su"
+  category: "AI & Antigravity"
+
+- word: "workflow"
+  meaning: "一連の作業手順"
+  roma: "itirennosagyouryoutei"
+  category: "AI & Antigravity"
+
+- word: "plan mode"
+  meaning: "計画策定モード"
+  roma: "keikakusakuteimo-do"
+  category: "AI & Antigravity"
+
+- word: "compact"
+  meaning: "会話履歴を圧縮要約"
+  roma: "kaiwarirekiwoassyukuyouyaku"
+  category: "AI & Antigravity"
+
+- word: "grill me"
+  meaning: "深掘り質問インタビュー"
+  roma: "fukaborisitumonintabyu-"
+  category: "AI & Antigravity"
+
+- word: "boost"
+  meaning: "最高精度ブースト思考"
+  roma: "saikouseidobu-stosikou"
+  category: "AI & Antigravity"
+
+# --- 【Git & GitHub 必須コマンド・用語】 ---
+- word: "git status"
+  meaning: "状態を確認する"
+  roma: "zyoutaiwokakuninsuru"
+  category: "Git & GitHub"
+
+- word: "git add"
+  meaning: "変更を準備する"
+  roma: "henkouwozyunbisuru"
+  category: "Git & GitHub"
+
+- word: "git commit"
+  meaning: "変更を確定記録する"
+  roma: "henkouwokakuteikirokusuru"
+  category: "Git & GitHub"
+
+- word: "git push"
+  meaning: "リモートへ送信する"
+  roma: "rimo-toesousinsuru"
+  category: "Git & GitHub"
+
+- word: "git pull"
+  meaning: "最新を取得合流する"
+  roma: "saisinwosidokugouryuusuru"
+  category: "Git & GitHub"
+
+- word: "git fetch"
+  meaning: "最新情報だけ確認取得"
+  roma: "saisinzyouhoudakekakuninsidoku"
+  category: "Git & GitHub"
+
+- word: "git checkout"
+  meaning: "ブランチを切り替える"
+  roma: "burantiwokirikayeru"
+  category: "Git & GitHub"
+
+- word: "git switch"
+  meaning: "ブランチを安全切替"
+  roma: "burantiwoanzengirikaye"
+  category: "Git & GitHub"
+
+- word: "git branch"
+  meaning: "分岐ブランチ一覧表示"
+  roma: "bunkiburantiitiranhyouzi"
+  category: "Git & GitHub"
+
+- word: "git merge"
+  meaning: "ブランチを合流統合する"
+  roma: "burantiwogouryuutougousuru"
+  category: "Git & GitHub"
+
+- word: "git rebase"
+  meaning: "履歴の根元を付け替える"
+  roma: "rirekinonemotowotukekayeru"
+  category: "Git & GitHub"
+
+- word: "git stash"
+  meaning: "作業を一時退避する"
+  roma: "sagyouwoitizitaihisuru"
+  category: "Git & GitHub"
+
+- word: "git stash pop"
+  meaning: "一時退避から復元する"
+  roma: "itizitaihikarafukugensuru"
+  category: "Git & GitHub"
+
+- word: "git reset"
+  meaning: "コミットを取り消す"
+  roma: "komittowotorikesu"
+  category: "Git & GitHub"
+
+- word: "git revert"
+  meaning: "打ち消しコミット作成"
+  roma: "utikesikomittosakusei"
+  category: "Git & GitHub"
+
+- word: "git diff"
+  meaning: "差分を確認比較する"
+  roma: "sabunwokakuninhikakusuru"
+  category: "Git & GitHub"
+
+- word: "git log"
+  meaning: "コミット履歴を表示"
+  roma: "komittorirekiwohyouzi"
+  category: "Git & GitHub"
+
+- word: "git clone"
+  meaning: "リポジトリを丸ごと複製"
+  roma: "ripozitoriwo marugotofukusei"
+  category: "Git & GitHub"
+
+- word: "git init"
+  meaning: "リポジトリを初期化生成"
+  roma: "ripozitoriwo syokikaseisei"
+  category: "Git & GitHub"
+
+- word: "git remote"
+  meaning: "リモート先を確認設定"
+  roma: "rimo-tosakiwokakuninsettei"
+  category: "Git & GitHub"
+
+- word: "git tag"
+  meaning: "重要版に印を付ける"
+  roma: "zyuuyouhanni sirusiwotukeru"
+  category: "Git & GitHub"
+
+- word: "pull request"
+  meaning: "合流承認リクエスト"
+  roma: "gouryuusyouninrikwesuto"
+  category: "Git & GitHub"
+
+- word: "merge conflict"
+  meaning: "変更の競合衝突"
+  roma: "henkounokyougousyoutotu"
+  category: "Git & GitHub"
+
+- word: "resolve conflict"
+  meaning: "競合を手動解決する"
+  roma: "kyougouwosyudoukaiketusuru"
+  category: "Git & GitHub"
+
+- word: "untracked files"
+  meaning: "未追跡の新規ファイル"
+  roma: "mituisekinosinkifairu"
+  category: "Git & GitHub"
+
+- word: "staging area"
+  meaning: "コミット待機場所"
+  roma: "komittotaikibasyo"
+  category: "Git & GitHub"
+
+- word: "working directory"
+  meaning: "現在の作業フォルダ"
+  roma: "genzainosagyouforuda"
+  category: "Git & GitHub"
+
+- word: "repository"
+  meaning: "貯蔵庫リポジトリ"
+  roma: "tyozoukOripozitori"
+  category: "Git & GitHub"
+
+- word: "fork"
+  meaning: "他人のリポを複製分岐"
+  roma: "taninnoripowofukuseibunki"
+  category: "Git & GitHub"
+
+- word: "issue"
+  meaning: "課題チケット報告"
+  roma: "kadaitikettohoukoku"
+  category: "Git & GitHub"
+
+- word: "commit message"
+  meaning: "変更理由の説明文"
+  roma: "henkouriyuunosetumeibun"
+  category: "Git & GitHub"
+
+- word: "git cherry pick"
+  meaning: "特定コミットのみ抽出"
+  roma: "tokuteikomittonomityuusyutu"
+  category: "Git & GitHub"
+
+- word: "git reflog"
+  meaning: "すべての操作全履歴記録"
+  roma: "subetenosousazenrireki"
+  category: "Git & GitHub"
+
+- word: "git clean"
+  meaning: "未追跡ゴミファイルを消去"
+  roma: "mituisekigomifairuwosyoukyo"
+  category: "Git & GitHub"
+
+- word: "git blame"
+  meaning: "各行の最終編集者を調査"
+  roma: "kakugyounosaisyuhyousyakentyousa"
+  category: "Git & GitHub"
+
+- word: "remote origin"
+  meaning: "既定の親リポジトリ接続先"
+  roma: "kiteinooyaripozitorisetuzokusaki"
+  category: "Git & GitHub"
+
+- word: "default branch"
+  meaning: "中心となる本線ブランチ"
+  roma: "tyuusintonaruhonsenburanti"
+  category: "Git & GitHub"
+
+- word: "commit hash"
+  meaning: "変更を特定する英数字識別子"
+  roma: "henkouwotokuteisurueisuuzisikibetusi"
+  category: "Git & GitHub"
+
+# --- 【ターミナル & シェルコマンド】 ---
+- word: "terminal"
+  meaning: "黒い画面ターミナル"
+  roma: "kuroigamenta-minaru"
+  category: "Terminal"
+
+- word: "powershell"
+  meaning: "パワーシェル端末"
+  roma: "pawa-syerutanmatu"
+  category: "Terminal"
+
+- word: "command line"
+  meaning: "文字で指示する画面"
+  roma: "mozidesizisurugamen"
+  category: "Terminal"
+
+- word: "current directory"
+  meaning: "現在いるフォルダ位置"
+  roma: "genzaiiruforudaiti"
+  category: "Terminal"
+
+- word: "parent directory"
+  meaning: "一つ上のフォルダ"
+  roma: "hitotuuenoforuda"
+  category: "Terminal"
+
+- word: "make directory"
+  meaning: "新しいフォルダを作成"
+  roma: "atarasiiforudawosakusei"
+  category: "Terminal"
+
+- word: "remove file"
+  meaning: "ファイルを削除消去"
+  roma: "fairuwosakuzyosyoukyo"
+  category: "Terminal"
+
+- word: "copy file"
+  meaning: "ファイルを複製コピー"
+  roma: "fairuwofukuseiko-pi-"
+  category: "Terminal"
+
+- word: "move file"
+  meaning: "ファイルを移動リネーム"
+  roma: "fairuwoidourine-mu"
+  category: "Terminal"
+
+- word: "list files"
+  meaning: "中身一覧をリスト表示"
+  roma: "nakamiitiranworisutohyouzi"
+  category: "Terminal"
+
+- word: "clear screen"
+  meaning: "画面表示をきれいに消去"
+  roma: "gamenhyouziwokireinisyoukyo"
+  category: "Terminal"
+
+- word: "kill process"
+  meaning: "暴走処理を強制停止"
+  roma: "bousousyouriwokyouseiteisi"
+  category: "Terminal"
+
+- word: "environment variable"
+  meaning: "OS環境変数設定"
+  roma: "o-esukankyouhensuusettei"
+  category: "Terminal"
+
+- word: "path setting"
+  meaning: "実行パスの検索登録"
+  roma: "zikkoupasunokensakutouroku"
+  category: "Terminal"
+
+- word: "administrator"
+  meaning: "最高管理者権限"
+  roma: "saikoukanrisyakengen"
+  category: "Terminal"
+
+- word: "execute script"
+  meaning: "プログラムを実行する"
+  roma: "puroguramuwozikkousuru"
+  category: "Terminal"
+
+- word: "standard input"
+  meaning: "キーボード標準入力"
+  roma: "ki-bo-dohyouzyunnyuuryoku"
+  category: "Terminal"
+
+- word: "standard output"
+  meaning: "画面への標準出力"
+  roma: "gamenenohyouzyunsyuturyoku"
+  category: "Terminal"
+
+- word: "error output"
+  meaning: "標準エラー出力"
+  roma: "hyouzyunerasyuturyoku"
+  category: "Terminal"
+
+- word: "pipe operator"
+  meaning: "出力を次に渡すパイプ"
+  roma: "syuturyokuwotuginiwatasupaipu"
+  category: "Terminal"
+
+# --- 【プログラミング基礎・開発用語】 ---
+- word: "function"
+  meaning: "命令をまとめた関数"
+  roma: "meireiwomatometakansuu"
+  category: "Programming"
+
+- word: "variable"
+  meaning: "値を入れる変数"
+  roma: "ataiwoireruhensuu"
+  category: "Programming"
+
+- word: "constant"
+  meaning: "上書き不能な定数"
+  roma: "uwagakifunounateisuu"
+  category: "Programming"
+
+- word: "parameter"
+  meaning: "関数に渡す引数"
+  roma: "kansuuniwatasuhikisuu"
+  category: "Programming"
+
+- word: "return value"
+  meaning: "処理結果の戻り値"
+  roma: "syourikekkanomodoriati"
+  category: "Programming"
+
+- word: "array list"
+  meaning: "順番のある配列リスト"
+  roma: "zyunbannoaruhaitureturisuto"
+  category: "Programming"
+
+- word: "object dictionary"
+  meaning: "キーと値の連想配列"
+  roma: "ki-toatainorensouhairetu"
+  category: "Programming"
+
+- word: "boolean logic"
+  meaning: "真偽値の判定論理"
+  roma: "singitinohanteironri"
+  category: "Programming"
+
+- word: "conditional branch"
+  meaning: "条件に応じた分岐処理"
+  roma: "zyoukennikouzitabunkisyouri"
+  category: "Programming"
+
+- word: "loop iteration"
+  meaning: "回数指定の繰り返し"
+  roma: "kaisuusiteinokurikaesi"
+  category: "Programming"
+
+- word: "asynchronous"
+  meaning: "待たずに進む非同期"
+  roma: "matazunisusumuhidouki"
+  category: "Programming"
+
+- word: "await promise"
+  meaning: "完了を待つ約束処理"
+  roma: "kanryouwomatu yakusokusyouri"
+  category: "Programming"
+
+- word: "event listener"
+  meaning: "キー監視リスナー"
+  roma: "ki-kansirisuna-"
+  category: "Programming"
+
+- word: "callback"
+  meaning: "完了時に呼ぶ関数"
+  roma: "kanryouziniyobukansuu"
+  category: "Programming"
+
+- word: "class inheritance"
+  meaning: "設計図の機能継承"
+  roma: "sekkeizunokinoukeisyou"
+  category: "Programming"
+
+- word: "interface"
+  meaning: "型や接続口の定義"
+  roma: "katayasetuzokukounoteigi"
+  category: "Programming"
+
+- word: "syntax error"
+  meaning: "文法記述の間違い"
+  roma: "bupouzkizyutunomatigai"
+  category: "Programming"
+
+- word: "runtime exception"
+  meaning: "実行時エラー例外"
+  roma: "zikkouzierareigai"
+  category: "Programming"
+
+- word: "try catch"
+  meaning: "エラー発生時の捕獲処理"
+  roma: "erahasseizinohokakusyouri"
+  category: "Programming"
+
+- word: "debug console"
+  meaning: "不具合調査用画面"
+  roma: "huguaitousayougamen"
+  category: "Programming"
+
+- word: "breakpoint"
+  meaning: "処理一時停止ポイント"
+  roma: "syouriitiziteisipointo"
+  category: "Programming"
+
+- word: "refactoring"
+  meaning: "動作維持でコード改善"
+  roma: "dousaizideko-dokaizen"
+  category: "Programming"
+
+- word: "unit test"
+  meaning: "単体機能の自動検査"
+  roma: "tantaikinounozidoukensa"
+  category: "Programming"
+
+- word: "framework"
+  meaning: "開発用土台枠組み"
+  roma: "kaihatuyoudodaiwakugumi"
+  category: "Programming"
+
+- word: "library package"
+  meaning: "便利な機能部品集"
+  roma: "bennrinakinoubuhinsyuu"
+  category: "Programming"
+
+- word: "dependency"
+  meaning: "外部ライブラリ依存関係"
+  roma: "gaiburaburarizyunkankei"
+  category: "Programming"
+
+- word: "install package"
+  meaning: "部品を取り込み導入"
+  roma: "buhinwotorikomidounyuu"
+  category: "Programming"
+
+- word: "build compile"
+  meaning: "実行用ファイルに変換"
+  roma: "zikkouyoufairunihenkan"
+  category: "Programming"
+
+- word: "local server"
+  meaning: "手元の検証用サーバー"
+  roma: "temotonokensyouyousa-ba-"
+  category: "Programming"
+
+- word: "deploy production"
+  meaning: "本番環境へ公開配備"
+  roma: "honbankankyouekoukaihaibi"
+  category: "Programming"
+
+# --- 【Web技術 & データベース】 ---
+- word: "html structure"
+  meaning: "画面の骨組み構造"
+  roma: "gamennohonegumikouzou"
+  category: "Web Tech"
+
+- word: "css style sheet"
+  meaning: "見た目と装飾デザイン"
+  roma: "mitametosousokudezain"
+  category: "Web Tech"
+
+- word: "javascript"
+  meaning: "動きをつける言語"
+  roma: "ugokiwotukerugengo"
+  category: "Web Tech"
+
+- word: "document object"
+  meaning: "画面要素のツリー構造"
+  roma: "gamenyousonotsuri-kouzou"
+  category: "Web Tech"
+
+- word: "click event"
+  meaning: "ボタン押下イベント"
+  roma: "botannoukaibento"
+  category: "Web Tech"
+
+- word: "audio context"
+  meaning: "音響合成エンジン"
+  roma: "onkyougouseienzin"
+  category: "Web Tech"
+
+- word: "canvas render"
+  meaning: "自由描画キャンバス"
+  roma: "ziyuubyougakanbasu"
+  category: "Web Tech"
+
+- word: "responsive design"
+  meaning: "画面幅自動調整設計"
+  roma: "gamenhabazidoutyouseisekkei"
+  category: "Web Tech"
+
+- word: "api endpoint"
+  meaning: "外部通信の受付窓口"
+  roma: "gaibutuusinnouketukemadoguti"
+  category: "Web Tech"
+
+- word: "http request"
+  meaning: "データ取得の要求送信"
+  roma: "de-tasyutokunoyoukyuusousin"
+  category: "Web Tech"
+
+- word: "http response"
+  meaning: "サーバーからの応答結果"
+  roma: "sa-ba-karanooutoukekka"
+  category: "Web Tech"
+
+- word: "json format"
+  meaning: "標準データ受渡形式"
+  roma: "hyouzyunde-tazyuzikeisiki"
+  category: "Web Tech"
+
+- word: "yaml format"
+  meaning: "人間が読みやすい設定形式"
+  roma: "ningengayomiyasuisetteikeisiki"
+  category: "Web Tech"
+
+- word: "database table"
+  meaning: "情報表組みデータ棚"
+  roma: "zyouhouhyoukumide-tadana"
+  category: "Database"
+
+- word: "primary key"
+  meaning: "重複しない主識別子"
+  roma: "tyoufukusinaisyusikibetusi"
+  category: "Database"
+
+- word: "foreign key"
+  meaning: "別表と紐付ける参照鍵"
+  roma: "beppyoutohimodukerusansyoukagi"
+  category: "Database"
+
+- word: "sql query"
+  meaning: "データベース検索命令"
+  roma: "de-tabe-sukensakumeirei"
+  category: "Database"
+
+- word: "index search"
+  meaning: "索引による高速検索"
+  roma: "sakuinniyorukousokukensaku"
+  category: "Database"
+
+- word: "transaction"
+  meaning: "一連の不可分更新処理"
+  roma: "itirennofukabunkousinsyouri"
+  category: "Database"
+
+- word: "rollback"
+  meaning: "異常時に直前へ巻き戻し"
+  roma: "izouzinitokuzenmakimodosi"
+  category: "Database"
+
+# --- 【プロジェクト管理・議事録・アジャイル】 ---
+- word: "agile sprint"
+  meaning: "短期間の反復開発期間"
+  roma: "tankikannohanpukukaihatukikan"
+  category: "Project"
+
+- word: "scrum meeting"
+  meaning: "朝の短時間状況共有会"
+  roma: "asanotanzikankyouyuukai"
+  category: "Project"
+
+- word: "product backlog"
+  meaning: "やりたいこと一覧台帳"
+  roma: "yaritaikotoitirandaityou"
+  category: "Project"
+
+- word: "user story"
+  meaning: "利用者の視点での要望"
+  roma: "riyousyanositenndeyoubou"
+  category: "Project"
+
+- word: "acceptance criteria"
+  meaning: "完了判定の合格基準"
+  roma: "kanryouhanteinogoukakukizyun"
+  category: "Project"
+
+- word: "milestone"
+  meaning: "開発の重要中間目標"
+  roma: "kaihatunozyuuyoutyukanmokuhyou"
+  category: "Project"
+
+- word: "deadline"
+  meaning: "絶対厳守の最終納期"
+  roma: "zettaigensyunosaikyuunouki"
+  category: "Project"
+
+- word: "agenda items"
+  meaning: "会議の検討議題目次"
+  roma: "kaiginokentougidaimokuzi"
+  category: "Project"
+
+- word: "meeting minutes"
+  meaning: "合意を残す公式議事録"
+  roma: "gouiwonokosukousikigiziroku"
+  category: "Project"
+
+- word: "action items"
+  meaning: "担当者別TODO課題"
+  roma: "tantousyabetutu-du-kadai"
+  category: "Project"
+
+- word: "decision log"
+  meaning: "決定理由の記録台帳"
+  roma: "ketteiriyuunokirokudaityou"
+  category: "Project"
+
+- word: "next action"
+  meaning: "次に着手すべき一歩"
+  roma: "tuginityakusyusubekiippo"
+  category: "Project"
+
+- word: "stakeholder"
+  meaning: "事業利害関係者一同"
+  roma: "zigyourigaikankeisyaitidou"
+  category: "Project"
+
+- word: "code review"
+  meaning: "品質向上の相互検査"
+  roma: "hinsitukouzyounosougokensa"
+  category: "Project"
+
+- word: "approve pull request"
+  meaning: "変更案を承認許可する"
+  roma: "henkouanwosyouninkyokasuru"
+  category: "Project"
+
+- word: "request changes"
+  meaning: "コード修正を再要求する"
+  roma: "ko-dosyuuseiwosaiyoukyuusuru"
+  category: "Project"
+
+- word: "continuous integration"
+  meaning: "自動継続ビルド検査"
+  roma: "zidoukeizokubirudokensa"
+  category: "Project"
+
+- word: "continuous delivery"
+  meaning: "自動本番リリース配備"
+  roma: "zidouhonbanriri-suhaibi"
+  category: "Project"
+
+# --- 【クラウド & インフラ & セキュリティ】 ---
+- word: "cloud infrastructure"
+  meaning: "ネット上の巨大計算資源"
+  roma: "nettozyounokyodaikeisansigen"
+  category: "Cloud & Infra"
+
+- word: "serverless function"
+  meaning: "常駐不要の従量課金関数"
+  roma: "zyoutyuuhuyounozyuuryoukankinsuu"
+  category: "Cloud & Infra"
+
+- word: "object storage bucket"
+  meaning: "ファイルを保存するバケツ"
+  roma: "fairuwohozonsurubaketu"
+  category: "Cloud & Infra"
+
+- word: "load balancer"
+  meaning: "アクセス集中を分散配分"
+  roma: "akusesusyuutyuuwobunsanhaihun"
+  category: "Cloud & Infra"
+
+- word: "auto scaling policy"
+  meaning: "混雑時に自動で台数を増殖"
+  roma: "konzatuzinizidoudedaisuuwozousyoku"
+  category: "Cloud & Infra"
+
+- word: "virtual private cloud"
+  meaning: "クラウド内に区切った専用網"
+  roma: "kuraudonainikugittasen'youmou"
+  category: "Cloud & Infra"
+
+- word: "domain name system"
+  meaning: "名前とIPアドレスの変換"
+  roma: "namaetoaipi-adoresunohenkan"
+  category: "Cloud & Infra"
+
+- word: "content delivery network"
+  meaning: "世界拠点からキャッシュ配信"
+  roma: "sekaikyotenkAranokkyassyuhasin"
+  category: "Cloud & Infra"
+
+- word: "monitoring dashboard"
+  meaning: "負荷のリアルタイム監視盤"
+  roma: "hukanoriarutaimukansiban"
+  category: "Cloud & Infra"
+
+- word: "health check endpoint"
+  meaning: "サーバー生存確認窓口"
+  roma: "sa-ba-seizonkakuninmadoguti"
+  category: "Cloud & Infra"
+
+- word: "ssh keygen"
+  meaning: "暗号通信鍵ペアの生成"
+  roma: "angoutuusinkagipeanoseisei"
+  category: "Security"
+
+- word: "personal access token"
+  meaning: "開発用アクセス秘密鍵"
+  roma: "kaihatuyouakusesuhimitukagi"
+  category: "Security"
+
+- word: "api key management"
+  meaning: "接続鍵の安全な保管管理"
+  roma: "setuzokukaginoanzennahokan"
+  category: "Security"
+
+- word: "cross site scripting"
+  meaning: "不正スクリプト挿入攻撃"
+  roma: "huseisukuriputosounyuukougeki"
+  category: "Security"
+
+- word: "sql injection"
+  meaning: "不正検索命令の混入攻撃"
+  roma: "huseikensakumeireinokonnyuukougeki"
+  category: "Security"
+
+- word: "ssl encryption"
+  meaning: "通信路の強力な暗号化保護"
+  roma: "tuusinronokyouryokunaangoukahogo"
+  category: "Security"
+
+# --- 【実務エンジニア単語コレクション】 ---
+- word: "variable declaration"
+  meaning: "変数を新しく用意する宣言"
+  roma: "hensuuwoatarasikuyouisirusengen"
+  category: "Programming"
+
+- word: "closure function"
+  meaning: "外側の変数を記憶する関数"
+  roma: "sotogawanophensuuwokiokusurukansuu"
+  category: "Programming"
+
+- word: "pure function"
+  meaning: "副作用のない清らかな関数"
+  roma: "hukusayounonaikiyorokanakansuu"
+  category: "Programming"
+
+- word: "immutable state"
+  meaning: "変更できない安全データ"
+  roma: "henkoudikinai anzende-ta"
+  category: "Programming"
+
+- word: "garbage collection"
+  meaning: "不要メモリ領域の自動掃除"
+  roma: "huyoumemoriryouikinotidousouzi"
+  category: "Programming"
+
+- word: "race condition"
+  meaning: "完了順で結果が変わる不具合"
+  roma: "kanryouzyundekekkagakawaruhuguai"
+  category: "Programming"
+
+- word: "deadlock state"
+  meaning: "お互い待って永久停止する膠着"
+  roma: "otagaimatteeikyuteisisurukoutyaku"
+  category: "Programming"
+
+- word: "dry principle"
+  meaning: "同じコードを二度書くな原則"
+  roma: "onaziko-dowonidokakunagensoku"
+  category: "Programming"
+
+- word: "kiss principle"
+  meaning: "できる限りシンプルに保て原則"
+  roma: "dekirukagirisimpurunitamotegensoku"
+  category: "Programming"
+
+- word: "yagni principle"
+  meaning: "今必要ない機能は作るな原則"
+  roma: "imahituyounainouhatukurunagensoku"
+  category: "Programming"
+
+- word: "technical debt"
+  meaning: "後回しにして溜まった負債"
+  roma: "atomawasinisitetamattahusai"
+  category: "Programming"
+
+- word: "spaghetti code"
+  meaning: "絡まり合って読めないコード"
+  roma: "karamariattedomenai ko-do"
+  category: "Programming"
+
+- word: "syntax sugar"
+  meaning: "読みやすく短く書ける記法"
+  roma: "yomiyasukumizikakukakerukihou"
+  category: "Programming"
+
+- word: "regular expression"
+  meaning: "文字パターンを検索する記法"
+  roma: "mozipata-nwokensakusurukihou"
+  category: "Programming"
+
+- word: "json web token"
+  meaning: "ログイン認証状態を運ぶ手形"
+  roma: "roguin'ninsyouzyoutaiwohakobutegata"
+  category: "Security"
+
+- word: "cors error"
+  meaning: "外部通信をブラウザが遮断"
+  roma: "gaibutuusinwoburauzagasyaadan"
+  category: "Security"
+
+- word: "web socket"
+  meaning: "常時双方向で会話する土管"
+  roma: "zyouzidouhoukoudekaiwasurudokan"
+  category: "Web Tech"
+
+- word: "restful api"
+  meaning: "直感的に資源を操作する設計"
+  roma: "tyokkantekinisigenwosousasurusekkei"
+  category: "Web Tech"
+
+- word: "rate limiting"
+  meaning: "過度な連続アクセスを遮断"
+  roma: "kadonarenzokuakusesuwosyadan"
+  category: "Security"
+
+# --- 【Git & GitHub 高度な操作・コマンド】 ---
+- word: "git log --oneline"
+  meaning: "履歴を一行で一覧表示"
+  roma: "rirekikirokuwoitigyoude"
+  category: "Git Advanced"
+
+- word: "git diff --staged"
+  meaning: "ステージ対象の差分のみ確認"
+  roma: "sute-zitaikisyounosabun"
+  category: "Git Advanced"
+
+- word: "git checkout -b"
+  meaning: "新規ブランチ作成と同時移動"
+  roma: "sinkiburantisakuseidouziidou"
+  category: "Git Advanced"
+
+- word: "git switch -c"
+  meaning: "安全に新ブランチを作成移動"
+  roma: "anzennisinnkiburantiwosakuseiidou"
+  category: "Git Advanced"
+
+- word: "git reset --soft"
+  meaning: "コミットのみ取消ステージ維持"
+  roma: "komittonomitorikesusute-ziizi"
+  category: "Git Advanced"
+
+- word: "git reset --hard"
+  meaning: "最新コミット以降の変更全消去"
+  roma: "saisinkomittouikounosyoukyo"
+  category: "Git Advanced"
+
+- word: "git commit --amend"
+  meaning: "直前のコミットメッセージ修正"
+  roma: "tyokuzennokomittosyuusei"
+  category: "Git Advanced"
+
+- word: "git pull --rebase"
+  meaning: "一直線の綺麗な履歴で合流"
+  roma: "ittokusennokireinarirekide"
+  category: "Git Advanced"
+
+- word: "git branch -d"
+  meaning: "マージ済みのブランチを安全削除"
+  roma: "ma-zizuminoburantiwoanzensakuzyo"
+  category: "Git Advanced"
+
+- word: "git branch -m"
+  meaning: "ブランチ名を変更リネーム"
+  roma: "burantimeiwohenkourine-mu"
+  category: "Git Advanced"
+
+- word: "git stash list"
+  meaning: "一時退避させた作業一覧"
+  roma: "itizitaihisasetasagyouitiran"
+  category: "Git Advanced"
+
+- word: "git stash drop"
+  meaning: "不要な退避データを完全消去"
+  roma: "huyounataihide-tawokanzensyoukyo"
+  category: "Git Advanced"
+
+- word: "git tag -a"
+  meaning: "注釈付き公式リリースタグ"
+  roma: "tyuusyakutukikousikiriri-su"
+  category: "Git Advanced"
+
+- word: "git cherry-pick"
+  meaning: "特定コミットのみを一本釣り適用"
+  roma: "tokuteikomittonomiipponturi"
+  category: "Git Advanced"
+
+- word: "git remote -v"
+  meaning: "接続先アドレス一覧を表示"
+  roma: "setuzokusakiadoresuitiran"
+  category: "Git Advanced"
+
+- word: "git clean -fd"
+  meaning: "未追跡ファイルと空フォルダ全消去"
+  roma: "mituisekifairutokaraforudazennsyoukyo"
+  category: "Git Advanced"
+
+- word: "git config --list"
+  meaning: "すべての設定一覧を表示"
+  roma: "subetenosetteiitiranwohyouzi"
+  category: "Git Advanced"
+
+- word: "git clone --depth 1"
+  meaning: "最新版だけを爆速クローン"
+  roma: "saisinhandakewobakusokukuro-n"
+  category: "Git Advanced"
+
+- word: "git merge --no-ff"
+  meaning: "必ず合流コミットを残してマージ"
+  roma: "kanarazugouryuukomittowonokosu"
+  category: "Git Advanced"
+
+- word: "git submodule update"
+  meaning: "外部組み込みリポジトリを更新"
+  roma: "gaibukumikomiripozitoriwo"
+  category: "Git Advanced"
+
+# --- 【Linux / ターミナル実務コマンド】 ---
+- word: "chmod 755"
+  meaning: "実行可能権限の付与設定"
+  roma: "zikkoukanoukengennohuyo"
+  category: "Linux & Shell"
+
+- word: "chmod 600"
+  meaning: "本人のみ閲覧の秘密権限設定"
+  roma: "honninnomieturannohimitukengen"
+  category: "Linux & Shell"
+
+- word: "sudo systemctl"
+  meaning: "管理者権限で常駐サービス操作"
+  roma: "kanrisyakengendezyoutyuusa-bisu"
+  category: "Linux & Shell"
+
+- word: "curl -X POST"
+  meaning: "HTTP通信で新規データを送信"
+  roma: "etti-ti-pi-tuusindesinki"
+  category: "Linux & Shell"
+
+- word: "wget -O file"
+  meaning: "名前を指定して直通ダウンロード"
+  roma: "namaewositeisitedaunro-do"
+  category: "Linux & Shell"
+
+- word: "grep -rn pattern"
+  meaning: "全フォルダから行番号付き検索"
+  roma: "zenforudakaragyoubangou"
+  category: "Linux & Shell"
+
+- word: "find . -name"
+  meaning: "指定の名前のファイルを探し出す"
+  roma: "siteinonamaenofairuwo"
+  category: "Linux & Shell"
+
+- word: "tar -zxvf"
+  meaning: "圧縮ファイルをその場に全展開"
+  roma: "assyukufairuwosonobade"
+  category: "Linux & Shell"
+
+- word: "zip -r archive"
+  meaning: "フォルダ丸ごとZip圧縮保存"
+  roma: "forudamarugotozippuassyuku"
+  category: "Linux & Shell"
+
+- word: "ps aux"
+  meaning: "稼働中の全プロセス一覧表示"
+  roma: "kadoutyuunozenpurosesuitiran"
+  category: "Linux & Shell"
+
+- word: "kill -9 pid"
+  meaning: "番号を指定して強制即時終了"
+  roma: "bangouwositeisitekyouseisokuzi"
+  category: "Linux & Shell"
+
+- word: "df -h"
+  meaning: "残りの空きディスク容量確認"
+  roma: "nokorinoakidisukuyouryou"
+  category: "Linux & Shell"
+
+- word: "du -sh"
+  meaning: "このフォルダの合計使用容量"
+  roma: "konoforudanogoukeisiyou"
+  category: "Linux & Shell"
+
+- word: "netstat -tuln"
+  meaning: "待受中の通信ポート一覧"
+  roma: "matiuketyuunotuusinpo-to"
+  category: "Linux & Shell"
+
+- word: "ping -c 4"
+  meaning: "相手サーバーとの開通テスト"
+  roma: "aitesa-ba-tonokaituutesuto"
+  category: "Linux & Shell"
+
+- word: "ssh-keygen -t rsa"
+  meaning: "秘密鍵と公開鍵のペアを新設"
+  roma: "himitukagitokoukaikagino"
+  category: "Linux & Shell"
+
+- word: "echo $PATH"
+  meaning: "コマンド検索パス一覧の確認"
+  roma: "komandokensakupasu"
+  category: "Linux & Shell"
+
+- word: "export ENV_VAR"
+  meaning: "環境変数をシステムに設定登録"
+  roma: "kankyouhensuuwosisutemuni"
+  category: "Linux & Shell"
+
+- word: "cat /dev/null"
+  meaning: "何もない空っぽデータを流し込む"
+  roma: "nanimonai karappode-tawo"
+  category: "Linux & Shell"
+
+- word: "tail -f app.log"
+  meaning: "最新ログをリアルタイム追跡表示"
+  roma: "saisinroguworiarutaimu"
+  category: "Linux & Shell"
+
+# --- 【Docker & コンテナ & 仮想化】 ---
+- word: "docker build"
+  meaning: "設計図からイメージを組み立て"
+  roma: "sekkeizukaraime-ziwo"
+  category: "Docker & Container"
+
+- word: "docker run"
+  meaning: "コンテナを新しく起動する"
+  roma: "kontenawaatarasikukidousuru"
+  category: "Docker & Container"
+
+- word: "docker ps -a"
+  meaning: "停止中含む全コンテナ一覧表示"
+  roma: "teisityuuhukumuzenkontena"
+  category: "Docker & Container"
+
+- word: "docker stop"
+  meaning: "動いているコンテナを安全停止"
+  roma: "ugoiteirukontenawoanzen"
+  category: "Docker & Container"
+
+- word: "docker rm"
+  meaning: "役目を終えたコンテナを破棄削除"
+  roma: "yakumewoouetakontenawo"
+  category: "Docker & Container"
+
+- word: "docker rmi"
+  meaning: "不要なベースイメージを削除"
+  roma: "huyounabe-suime-ziwo"
+  category: "Docker & Container"
+
+- word: "docker exec -it"
+  meaning: "起動中コンテナの中に潜入操作"
+  roma: "kidoutyuukontenanoni"
+  category: "Docker & Container"
+
+- word: "docker logs"
+  meaning: "コンテナ内部の出力ログを確認"
+  roma: "kontenanaibunosyuturyokurogu"
+  category: "Docker & Container"
+
+- word: "docker compose up"
+  meaning: "複数サーバーを一斉に同時起動"
+  roma: "hukusuusa-ba-woisseini"
+  category: "Docker & Container"
+
+- word: "docker compose down"
+  meaning: "一斉起動した全サーバーを完全撤収"
+  roma: "isseikidousitazensa-ba-"
+  category: "Docker & Container"
+
+# --- 【フロントエンド & UI & JavaScript】 ---
+- word: "document querySelector"
+  meaning: "画面から特定の部品を探し出す"
+  roma: "gamenkaratokuteinobuhin"
+  category: "Frontend"
+
+- word: "addEventListener"
+  meaning: "クリック等の操作を待ち構える"
+  roma: "kurikkutounosousawo"
+  category: "Frontend"
+
+- word: "preventDefault"
+  meaning: "ブラウザ既定の動作をキャンセル"
+  roma: "burauzakiteinodousawo"
+  category: "Frontend"
+
+- word: "stopPropagation"
+  meaning: "親要素へのイベント連鎖を阻止"
+  roma: "oyayousoenoibentorensa"
+  category: "Frontend"
+
+- word: "setTimeout"
+  meaning: "指定した秒数後に一度だけ実行"
+  roma: "siteisitabyousuugoni"
+  category: "Frontend"
+
+- word: "setInterval"
+  meaning: "指定した間隔でずっと定期実行"
+  roma: "siteisitakankakude"
+  category: "Frontend"
+
+- word: "clearInterval"
+  meaning: "繰り返していた定期処理を停止"
+  roma: "kurikaesiteitateikisyouri"
+  category: "Frontend"
+
+- word: "localStorage"
+  meaning: "ブラウザ内にデータを永久保存"
+  roma: "burauzaninide-tawoeikyuu"
+  category: "Frontend"
+
+- word: "sessionStorage"
+  meaning: "タブを閉じるまでの限定一時保存"
+  roma: "tabuwo tozirumadenoitizi"
+  category: "Frontend"
+
+- word: "JSON parse"
+  meaning: "文字列をオブジェクト変数に変換"
+  roma: "moziretuwoobuziekutoni"
+  category: "Frontend"
+
+- word: "JSON stringify"
+  meaning: "変数を保存用の一行文字列に変換"
+  roma: "hensuuwohozonyouno"
+  category: "Frontend"
+
+- word: "fetch API"
+  meaning: "裏で非同期にサーバーとデータ送受信"
+  roma: "uradehidoukinisa-ba-to"
+  category: "Frontend"
+
+- word: "async function"
+  meaning: "非同期処理を含む特殊な関数定義"
+  roma: "hidoukisyouriwohukumu"
+  category: "Frontend"
+
+- word: "await promise"
+  meaning: "結果が返ってくるまで行を一時停止"
+  roma: "kekkagakaettekurumade"
+  category: "Frontend"
+
+- word: "Array map"
+  meaning: "すべての要素を別の形に変換加工"
+  roma: "subetenoyousowobetunokatati"
+  category: "Frontend"
+
+- word: "Array filter"
+  meaning: "条件に合格した要素だけを選別抽出"
+  roma: "zyoukennnigoukaku"
+  category: "Frontend"
+
+- word: "Array reduce"
+  meaning: "配列の全要素を一つに畳み込み集計"
+  roma: "hairetunozennousowo"
+  category: "Frontend"
+
+- word: "Array forEach"
+  meaning: "配列の要素を順に取り出して処理"
+  roma: "hairetunoyousowozyunni"
+  category: "Frontend"
+
+- word: "Object keys"
+  meaning: "オブジェクトの全項目名一覧取得"
+  roma: "obuziekutonoko-mokumei"
+  category: "Frontend"
+
+- word: "Object values"
+  meaning: "オブジェクトの全データ値一覧取得"
+  roma: "obuziekutonode-taati"
+  category: "Frontend"
+
+# --- 【HTTPステータスコード & 通信】 ---
+- word: "200 OK"
+  meaning: "通信リクエスト大成功"
+  roma: "tuusinrikwesutodaiseikou"
+  category: "HTTP Status"
+
+- word: "201 Created"
+  meaning: "新しいデータの作成完了"
+  roma: "atarasiide-tanosakusei"
+  category: "HTTP Status"
+
+- word: "204 No Content"
+  meaning: "処理成功だが返すデータなし"
+  roma: "syouriseikouhenkyakude-tanasi"
+  category: "HTTP Status"
+
+- word: "301 Moved"
+  meaning: "新しいURLへ恒久的に移転転送"
+  roma: "atarasiiyu-a-ruerue"
+  category: "HTTP Status"
+
+- word: "304 Not Modified"
+  meaning: "更新なし前回のキャッシュを使用"
+  roma: "kousinnasizenkainokyassyu"
+  category: "HTTP Status"
+
+- word: "400 Bad Request"
+  meaning: "送られた形式が不正な要求"
+  roma: "okuraretakeisikigahusei"
+  category: "HTTP Status"
+
+- word: "401 Unauthorized"
+  meaning: "ログイン認証が必要な保護区"
+  roma: "roguinninsyougahituyou"
+  category: "HTTP Status"
+
+- word: "403 Forbidden"
+  meaning: "アクセス権限がないため立入禁止"
+  roma: "akusesukengenganaikaratatiiri"
+  category: "HTTP Status"
+
+- word: "404 Not Found"
+  meaning: "指定されたページやデータが存在しない"
+  roma: "siteisaretade-tagasonzaisinai"
+  category: "HTTP Status"
+
+- word: "405 Method Not Allowed"
+  meaning: "そのHTTP操作は許可されていない"
+  roma: "sonosousahakyokasareteinai"
+  category: "HTTP Status"
+
+- word: "408 Request Timeout"
+  meaning: "通信時間が長すぎて時間切れ"
+  roma: "tuusinzikangonagasugitezikangire"
+  category: "HTTP Status"
+
+- word: "409 Conflict"
+  meaning: "既存データと競合衝突が発生"
+  roma: "kizonde-tatokyougougassei"
+  category: "HTTP Status"
+
+- word: "429 Too Many Requests"
+  meaning: "短時間のアクセス過多で制限中"
+  roma: "tanzikannoakusesukata"
+  category: "HTTP Status"
+
+- word: "500 Internal Error"
+  meaning: "サーバー内部で予期せぬ重大障害"
+  roma: "sa-ba-naibudeyokisenu"
+  category: "HTTP Status"
+
+- word: "502 Bad Gateway"
+  meaning: "中継サーバーとの接続に失敗"
+  roma: "tyuukeisa-ba-tonosetuzoku"
+  category: "HTTP Status"
+
+- word: "503 Service Unavailable"
+  meaning: "過負荷やメンテでサービス停止中"
+  roma: "kahukayamentedesa-bisu"
+  category: "HTTP Status"
+
+- word: "504 Gateway Timeout"
+  meaning: "奥のサーバーから時間内に応答なし"
+  roma: "okunosa-ba-karaoutounasi"
+  category: "HTTP Status"
+
+# --- 【テスト・品質保証・デバッグ】 ---
+- word: "test driven development"
+  meaning: "テストを先に書いてから実装する手法"
+  roma: "tesutowosakinikaitekazi"
+  category: "Testing & QA"
+
+- word: "mock object"
+  meaning: "本物の代わりに動くダミーの偽物部品"
+  roma: "honmononokawarininisebuhin"
+  category: "Testing & QA"
+
+- word: "stub response"
+  meaning: "決まった値を返すだけの固定返答器"
+  roma: "kimattaataiwo kaesudake"
+  category: "Testing & QA"
+
+- word: "assertion check"
+  meaning: "計算結果が期待通りか厳密に照合検査"
+  roma: "keisankekkagakitaitourika"
+  category: "Testing & QA"
+
+- word: "integration test"
+  meaning: "複数の部品を組み合わせて行う結合検査"
+  roma: "hukusuunobuhinwokumiawasete"
+  category: "Testing & QA"
+
+- word: "end to end test"
+  meaning: "画面操作から通信まで人間目線の全通検査"
+  roma: "gamensousakaratuusinmade"
+  category: "Testing & QA"
+
+- word: "regression test"
+  meaning: "修正によって別の場所が壊れていないか検査"
+  roma: "syuuseiniyottekowareteinaika"
+  category: "Testing & QA"
+
+- word: "load stress test"
+  meaning: "限界を超える負荷をかけて耐性を測る検査"
+  roma: "genkaiwokoeruhukawo"
+  category: "Testing & QA"
+
+- word: "fuzz testing"
+  meaning: "大量のデタラメな異常値を浴びせる破壊検査"
+  roma: "tairyounodetaramenaizyou"
+  category: "Testing & QA"
+
+- word: "code coverage"
+  meaning: "全体の何パーセントをテストできたかの指標"
+  roma: "zentainonanpa-sento"
+  category: "Testing & QA"
+
+# --- 【エディタ & VSCode & ショートカット】 ---
+- word: "command palette"
+  meaning: "あらゆる機能を一発検索して呼ぶ窓"
+  roma: "arayurukinouwoippatukensaku"
+  category: "Editor & Shortcuts"
+
+- word: "toggle terminal"
+  meaning: "画面下の黒い端末の表示非表示を切替"
+  roma: "gamenkanotanmatunokirikae"
+  category: "Editor & Shortcuts"
+
+- word: "split editor"
+  meaning: "画面を左右に分割して2ファイル並べて表示"
+  roma: "gamenwosayuunibunkatusite"
+  category: "Editor & Shortcuts"
+
+- word: "find in files"
+  meaning: "プロジェクト内の全ファイルから一斉検索"
+  roma: "zenfairukaraisseikensaku"
+  category: "Editor & Shortcuts"
+
+- word: "replace in files"
+  meaning: "プロジェクト全体を対象に文字を一括置換"
+  roma: "purozyekutozentaiwoikkatutikan"
+  category: "Editor & Shortcuts"
+
+- word: "multi cursor"
+  meaning: "複数行にカーソルを置いて同時にまとめて編集"
+  roma: "hukusuugyounika-soruwoodouzi"
+  category: "Editor & Shortcuts"
+
+- word: "format document"
+  meaning: "乱れた行揃えや余白を一瞬で美しく自動整形"
+  roma: "midaretasoroezidouseikei"
+  category: "Editor & Shortcuts"
+
+- word: "rename symbol"
+  meaning: "変数名を変えると使われている全箇所を一括変更"
+  roma: "hensuumeiwokayerutozenkasyo"
+  category: "Editor & Shortcuts"
+
+- word: "go to definition"
+  meaning: "その関数が作られた元の場所へワープ跳躍"
+  roma: "sonokansuugatsukuraretabasyoe"
+  category: "Editor & Shortcuts"
+
+- word: "fold code block"
+  meaning: "長すぎる関数の処理を折りたたんで隠す"
+  roma: "nagasugirukansuunosyouriwo"
+  category: "Editor & Shortcuts"
+
+# --- 【AIモデル & 機械学習 & プロンプト】 ---
+- word: "foundation model"
+  meaning: "あらゆる知能の土台となる巨大基礎AI"
+  roma: "arayurutinounododainaru"
+  category: "AI & ML"
+
+- word: "neural network"
+  meaning: "脳の神経回路網を模倣した計算構造"
+  roma: "nounosinkeikairoumoumimota"
+  category: "AI & ML"
+
+- word: "weights and biases"
+  meaning: "AIが学習によって獲得した知識の数値群"
+  roma: "e-aigagakusyuudekakutoku"
+  category: "AI & ML"
+
+- word: "loss function"
+  meaning: "正解とAIの予測とのズレを数値化する式"
+  roma: "seikaitoyosokutonozure"
+  category: "AI & ML"
+
+- word: "gradient descent"
+  meaning: "誤差の坂道を下って賢く調整する計算法"
+  roma: "gosanospakamitiwokudatte"
+  category: "AI & ML"
+
+- word: "overfitting"
+  meaning: "訓練データにばかり慣れすぎて応用が利かない状態"
+  roma: "kunrende-tanibakarinarete"
+  category: "AI & ML"
+
+- word: "transfer learning"
+  meaning: "賢いAIの頭脳を別の専門分野に応用転用"
+  roma: "kashikoi e-aino zunouwo"
+  category: "AI & ML"
+
+- word: "retrieval augmented"
+  meaning: "社内文書を検索して正確に答えるRAG技術"
+  roma: "syanai bunsyowokensakusite"
+  category: "AI & ML"
+
+- word: "semantic search"
+  meaning: "単語の文字一致ではなく意味の近さで検索"
+  roma: "tangunomozidewanakuimino"
+  category: "AI & ML"
+
+- word: "context window"
+  meaning: "AIが一度に脳内に広げられる記憶の窓"
+  roma: "e-aigaitidoninounaini"
+  category: "AI & ML"
+
+- word: "top-p sampling"
+  meaning: "上位の確率の単語群からランダムに言葉を選ぶ"
+  roma: "zyouikakuritudotangogun"
+  category: "AI & ML"
+
+- word: "instruction tuning"
+  meaning: "指示された命令に素直に従うよう調教する学習"
+  roma: "sizisaretameireinisunao"
+  category: "AI & ML"
+
+- word: "reinforcement learning"
+  meaning: "良い回答には褒美を与えて賢くする強化学習"
+  roma: "iikaitounihahoubiwoataete"
+  category: "AI & ML"
+
+- word: "safety guardrail"
+  meaning: "危険な発言や情報漏洩を遮断する安全柵"
+  roma: "kikennahatugenyazyouhou"
+  category: "AI & ML"
+
+- word: "prompt injection"
+  meaning: "AIを騙して秘密の指示を吐き出させる悪意の細工"
+  roma: "e-aiwodamasitehimitunoshizi"
+  category: "AI & ML"
+
+# --- 【ビジネス・会議・議事録フレーズ】 ---
+- word: "wrap up meeting"
+  meaning: "会議を締めくくって要点を整理"
+  roma: "kaigiwosimekukutteyouten"
+  category: "Business Meeting"
+
+- word: "takeaway points"
+  meaning: "会議から持ち帰る重要ポイント"
+  roma: "kaigikaramotikaeru"
+  category: "Business Meeting"
+
+- word: "sign off approval"
+  meaning: "最終責任者による正式サイン承認"
+  roma: "saisyusekininsyaniyorusyounin"
+  category: "Business Meeting"
+
+- word: "risk mitigation"
+  meaning: "予期される危機を未然に緩和する対策"
+  roma: "yokisarerukikiwomizenni"
+  category: "Business Meeting"
+
+- word: "feasibility study"
+  meaning: "技術や予算面で本当に実現可能かの事前調査"
+  roma: "gizyutuyayosannmendekanouka"
+  category: "Business Meeting"
+
+- word: "proof of concept"
+  meaning: "実際に小さな試作を作って動くか確かめる実証"
+  roma: "zissaini siisanamokkuwotukutte"
+  category: "Business Meeting"
+
+- word: "scope creep"
+  meaning: "知らない間にやることが膨れ上がっていく現象"
+  roma: "siranai aidanifukureagaru"
+  category: "Business Meeting"
+
+- word: "timebox activity"
+  meaning: "成果に関わらず時間で区切って集中する枠"
+  roma: "seikanikakawarazuzikande"
+  category: "Business Meeting"
+
+- word: "retrospective retro"
+  meaning: "次をもっと良くするためのチーム振り返り会"
+  roma: "tugiwoyokusurutameno"
+  category: "Business Meeting"
+
+- word: "keep problem try"
+  meaning: "良かった点と課題と次回挑戦の振り返り枠"
+  roma: "yokattatentokadaitotugi"
+  category: "Business Meeting"
+
+- word: "blocker issue"
+  meaning: "解決しないと作業が完全に止まってしまう障害"
+  roma: "kaiketusinaitosagyougatomaru"
+  category: "Business Meeting"
+
+- word: "workaround solution"
+  meaning: "根本解決までの間を凌ぐ応急処置の回避策"
+  roma: "konponkaiketumadenooukyuu"
+  category: "Business Meeting"
+
+- word: "cost benefit"
+  meaning: "かけた費用に対して得られる成果の釣り合い"
+  roma: "kakatetahiyounitaisiteseika"
+  category: "Business Meeting"
+
+- word: "key performance"
+  meaning: "目標達成度合いを客観的に測る重要指標"
+  roma: "mokuhyoutasseidoaiwosokutei"
+  category: "Business Meeting"
+
+- word: "service level agreement"
+  meaning: "システム稼働率を保証する公式の契約基準"
+  roma: "sisutemukadourituwohoshou"
+  category: "Business Meeting"
+
+- word: "high availability"
+  meaning: "24時間365日絶対に落ちない高可用性"
+  roma: "nizyuuyozikanotinaikoukayousei"
+  category: "Infrastructure"
+
+- word: "disaster recovery"
+  meaning: "大震災などの天変地異からシステムを復旧"
+  roma: "daisinsaitounotenpentii"
+  category: "Infrastructure"
+
+- word: "failover switch"
+  meaning: "親機が壊れた瞬間に自動で予備機へ切り替え"
+  roma: "oyakigakowaretasunkanniyobi"
+  category: "Infrastructure"
+
+- word: "single point of failure"
+  meaning: "ここ一箇所が壊れると全体が共倒れする急所"
+  roma: "kokoitikasyogakowareruto"
+  category: "Infrastructure"
+
+- word: "zero downtime"
+  meaning: "利用者に気づかれずにサービス無停止で更新"
+  roma: "riyousyanikidukarezunimuteisi"
+  category: "Infrastructure"
+
+# --- 【アルゴリズム & データ構造】 ---
+- word: "binary search tree"
+  meaning: "左右に大小で分けて高速に探せる木構造"
+  roma: "sayuunidaisoude"
+  category: "Algorithm"
+
+- word: "hash table map"
+  meaning: "キーから計算した番地にデータを一発格納"
+  roma: "ki-karakeisansitabannchini"
+  category: "Algorithm"
+
+- word: "linked list node"
+  meaning: "データ同士が次の矢印で芋づる式に繋がる構造"
+  roma: "de-tadousigatuginoyazirushi"
+  category: "Algorithm"
+
+- word: "stack lifo"
+  meaning: "後から入れたものが最初に出てくる皿積み構造"
+  roma: "atokaratairetamono"
+  category: "Algorithm"
+
+- word: "queue fifo"
+  meaning: "先に来たものが最初に処理される行列順番待ち"
+  roma: "sakinikitamono"
+  category: "Algorithm"
+
+- word: "depth first search"
+  meaning: "行けるところまで一番奥まで突き進む深さ探索"
+  roma: "ikerutokoromadeokumade"
+  category: "Algorithm"
+
+- word: "breadth first search"
+  meaning: "手前の近い層から同心円状に広げていく幅探索"
+  roma: "temanonotikaisoukara"
+  category: "Algorithm"
+
+- word: "dynamic programming"
+  meaning: "途中の小計算結果をメモして使い回す高速手法"
+  roma: "totyuunosyoukeisankekka"
+  category: "Algorithm"
+
+- word: "divide and conquer"
+  meaning: "難問を小さな問題に細かく砕いて個別に解く"
+  roma: "nanmonwosiisanakodai"
+  category: "Algorithm"
+
+- word: "big o notation"
+  meaning: "データが増えた時に処理時間がどう伸びるかの表記"
+  roma: "de-tagahuetatokini"
+  category: "Algorithm"
+
+# --- 【ネットワーク & 通信プロトコル】 ---
+- word: "tcp ip model"
+  meaning: "インターネットを支える確実な通信規格"
+  roma: "inta-nettowosasaerukikaku"
+  category: "Network"
+
+- word: "udp datagram"
+  meaning: "届くか確認せず高速で送りつける配信規格"
+  roma: "todokukakakuninsueubakusoku"
+  category: "Network"
+
+- word: "ip routing table"
+  meaning: "パケットをどの道順で送ればいいかの案内地図"
+  roma: "pakeltowodonomitizunn"
+  category: "Network"
+
+- word: "subnet mask"
+  meaning: "同じ社内ネットワークにいる範囲を区切る境界"
+  roma: "onazisyanainettowa-ku"
+  category: "Network"
+
+- word: "default gateway"
+  meaning: "外のインターネットの世界へ出ていく玄関口"
+  roma: "sotono inta-nettonogenkan"
+  category: "Network"
+
+- word: "dhcp server"
+  meaning: "参加してきたPCに自動でIPアドレスを配る係"
+  roma: "sankasitekitapi-si-ni"
+  category: "Network"
+
+- word: "mac address"
+  meaning: "世界に一つしかないネットワーク機器固有の番号"
+  roma: "sekaini hitotusikanai"
+  category: "Network"
+
+- word: "websocket handshake"
+  meaning: "常時接続を開始するための最初の挨拶通信"
+  roma: "zyouzisetuzokuwokaisi"
+  category: "Network"
+
+- word: "grpc protocol"
+  meaning: "高速で型安全なマイクロサービス間通信"
+  roma: "kousokudekataanzenna"
+  category: "Network"
+
+- word: "graphql schema"
+  meaning: "問い合わせ可能なデータ項目の型定義書"
+  roma: "toiawasekanounade-ta"
+  category: "Network"
+
+# --- 【モダンWeb & デザイン & アーキテクチャ】 ---
+- word: "microservices"
+  meaning: "巨大アプリを小さな独立サービス群に分解"
+  roma: "kyodaianpuriwosiisana"
+  category: "Architecture"
+
+- word: "monolithic app"
+  meaning: "全ての機能が一つの塊に凝縮された伝統構造"
+  roma: "subetenokinougahitotuno"
+  category: "Architecture"
+
+- word: "event driven"
+  meaning: "何かが起きた合図を受け取って連鎖的に動く設計"
+  roma: "nanikagaokitaaizu"
+  category: "Architecture"
+
+- word: "server side rendering"
+  meaning: "サーバー側でHTMLを完成させてから配る方式"
+  roma: "sa-ba-gawade"
+  category: "Architecture"
+
+- word: "client side rendering"
+  meaning: "ブラウザが自力でJavaScriptを動かして画面を描画"
+  roma: "burauzagazirikitikade"
+  category: "Architecture"
+
+- word: "static site generator"
+  meaning: "事前に全ページを静的ファイルとして書き出す方式"
+  roma: "zizennizenpe-ziwo"
+  category: "Architecture"
+
+- word: "progressive web app"
+  meaning: "ブラウザのサイトをスマホアプリのように動かす技術"
+  roma: "burauzano saitowoapuri"
+  category: "Architecture"
+
+- word: "web assembly"
+  meaning: "ブラウザ内でCやRustを爆速実行する新技術"
+  roma: "burauzanaidekousoku"
+  category: "Architecture"
+
+- word: "shadow dom"
+  meaning: "外部のCSSやJSから隔離された独立カプセル要素"
+  roma: "gaibunossi-esu-esu"
+  category: "Architecture"
+
+- word: "web components"
+  meaning: "再利用可能なカスタムHTMLタグを自作する規格"
+  roma: "sairiyoukanounakasutamu"
+  category: "Architecture"
+
+# --- 【Antigravity & AI & エンジニア実務 厳選109語 (500語達成)】 ---
+- word: "code review feedback"
+  meaning: "より良い設計への建設的な助言"
+  roma: "yoriyoisekkei"
+  category: "Engineer Vocab"
+
+- word: "pull request merged"
+  meaning: "変更が本線ブランチに無事統合"
+  roma: "henkougahonsenburantini"
+  category: "Engineer Vocab"
+
+- word: "continuous deployment"
+  meaning: "合格したコードを即座に自動公開"
+  roma: "goukaku sitako-dowosokuzi"
+  category: "Engineer Vocab"
+
+- word: "zero config setup"
+  meaning: "面倒な設定なしで即座に動く親切設計"
+  roma: "mendounasetteinashide"
+  category: "Engineer Vocab"
+
+- word: "command line interface"
+  meaning: "キーボード入力で操作する文字画面"
+  roma: "ki-bo-donyuuryokude"
+  category: "Engineer Vocab"
+
+- word: "graphical user interface"
+  meaning: "マウスやタッチで直感操作する画面"
+  roma: "mausuya tattide"
+  category: "Engineer Vocab"
+
+- word: "software development kit"
+  meaning: "開発に必要な道具や部品のまとめ袋"
+  roma: "kaihatunihituyounadougu"
+  category: "Engineer Vocab"
+
+- word: "application interface"
+  meaning: "プログラム同士がデータをやり取りする口"
+  roma: "puroguramudousigade-ta"
+  category: "Engineer Vocab"
+
+- word: "data visualization"
+  meaning: "数字の羅列をグラフや図表にして可視化"
+  roma: "suuzinoraretuwogurafuni"
+  category: "Engineer Vocab"
+
+- word: "machine learning pipeline"
+  meaning: "データ収集から学習予測までの一連の流れ"
+  roma: "de-tasyuusyuukara"
+  category: "Engineer Vocab"
+
+- word: "deep neural network"
+  meaning: "何層も深く重ねた深層学習モデル"
+  roma: "nansoumofukakukasaneta"
+  category: "Engineer Vocab"
+
+- word: "supervised learning"
+  meaning: "正解のラベル見本を与えて勉強させる方式"
+  roma: "seikainoraberumihonwo"
+  category: "Engineer Vocab"
+
+- word: "unsupervised learning"
+  meaning: "正解なしでデータ自身の群れを見つける方式"
+  roma: "seikainaside"
+  category: "Engineer Vocab"
+
+- word: "feature engineering"
+  meaning: "AIが学習しやすいようにデータを加工整頓"
+  roma: "e-aigagakusyuusiyasuku"
+  category: "Engineer Vocab"
+
+- word: "hyperparameter tuning"
+  meaning: "AIの学習効率が最大になる設定値の探索"
+  roma: "e-ainogakusyuukouritu"
+  category: "Engineer Vocab"
+
+- word: "model inference speed"
+  meaning: "AIが質問されてから答えを出すまでの速さ"
+  roma: "e-aigasitumonsarete"
+  category: "Engineer Vocab"
+
+- word: "edge computing"
+  meaning: "クラウドではなく手元の端末でAIを動かす"
+  roma: "kuraudodewanakutemotono"
+  category: "Engineer Vocab"
+
+- word: "latency optimization"
+  meaning: "操作してから反応が返るまでの待ち時間を短縮"
+  roma: "sousasitekarahannoumade"
+  category: "Engineer Vocab"
+
+- word: "throughput capacity"
+  meaning: "1秒間に処理できるデータ転送の総量"
+  roma: "itibyoukannisyouri"
+  category: "Engineer Vocab"
+
+- word: "horizontal scaling"
+  meaning: "サーバーの台数を横に増やして負荷分散"
+  roma: "sa-ba-nodaisuuwoyokoni"
+  category: "Engineer Vocab"
+
+- word: "vertical scaling"
+  meaning: "サーバー単体のCPUやメモリを強化増設"
+  roma: "sa-ba-tantaino si-pi-yu-"
+  category: "Engineer Vocab"
+
+- word: "database sharding"
+  meaning: "膨大すぎるデータを複数のデータベースに分割"
+  roma: "boudaisugirude-tawo"
+  category: "Engineer Vocab"
+
+- word: "read write replica"
+  meaning: "読取専用と書込専用で役割分担する予備機"
+  roma: "yomitorisen'youtokakikomi"
+  category: "Engineer Vocab"
+
+- word: "caching layer"
+  meaning: "同じ質問に瞬時に即答するための記憶層"
+  roma: "onazisitumonnisokuzini"
+  category: "Engineer Vocab"
+
+- word: "in memory redis"
+  meaning: "超高速に読み書きできるメモリ型保管庫"
+  roma: "tyoukousokuniyomikaki"
+  category: "Engineer Vocab"
+
+- word: "search engine indexing"
+  meaning: "何百万件の文書から一瞬で見つけ出す索引"
+  roma: "nanhyakumannkennnobunsyo"
+  category: "Engineer Vocab"
+
+- word: "message queue pubsub"
+  meaning: "通信相手が忙しくてもメッセージを一時保持"
+  roma: "tuusinaitegaisogasikutemo"
+  category: "Engineer Vocab"
+
+- word: "micro frontends"
+  meaning: "巨大な画面を部品ごとに別チームで分担開発"
+  roma: "kyodainagamenwobuhin"
+  category: "Engineer Vocab"
+
+- word: "serverless backend"
+  meaning: "サーバー管理から解放される最新構成"
+  roma: "sa-ba-kanrikara"
+  category: "Engineer Vocab"
+
+- word: "static file hosting"
+  meaning: "HTMLや画像を格安で世界中に超速配信"
+  roma: "etti-ti-emu-eruyagazou"
+  category: "Engineer Vocab"
+
+- word: "domain driven design"
+  meaning: "業務の知識やルールをそのままコードで表現"
+  roma: "gyoumunotisikiyaruru"
+  category: "Engineer Vocab"
+
+- word: "clean architecture"
+  meaning: "外部の変更に左右されない美しい同心円設計"
+  roma: "gaibunohenkounisayuusarenai"
+  category: "Engineer Vocab"
+
+- word: "hexagonal architecture"
+  meaning: "出入口をポートとアダプタで分離する設計"
+  roma: "deirigutiwopo-totoadaputa"
+  category: "Engineer Vocab"
+
+- word: "event sourcing"
+  meaning: "状態ではなく起きた出来事の全履歴を保存"
+  roma: "zyoutaidewanakuokitadekigoto"
+  category: "Engineer Vocab"
+
+- word: "cqrs pattern"
+  meaning: "読み取り用と書き込み用の処理系統を完全分離"
+  roma: "yomitoriyoutokakikomiyou"
+  category: "Engineer Vocab"
+
+- word: "api gateway router"
+  meaning: "外部からの全アクセスを一手に受けて交通整理"
+  roma: "gaibukaranazenakusesu"
+  category: "Engineer Vocab"
+
+- word: "reverse proxy cache"
+  meaning: "代理でリクエストを受けて高速返答する関所"
+  roma: "dairiderikwesutowouukete"
+  category: "Engineer Vocab"
+
+- word: "dns health check"
+  meaning: "壊れたサーバーへの通信を名前解決で自動除外"
+  roma: "kowaretasa-ba-enotuusin"
+  category: "Engineer Vocab"
+
+- word: "ssl tls termination"
+  meaning: "暗号化された通信を玄関でまとめて安全解読"
+  roma: "angoukasaretatuusin"
+  category: "Engineer Vocab"
+
+- word: "web application firewall"
+  meaning: "悪意のある不正アクセスを検知して遮断する盾"
+  roma: "akui noaruhuseiakusesu"
+  category: "Engineer Vocab"
+
+- word: "identity provider"
+  meaning: "GoogleやGitHubで一発ログインする認証所"
+  roma: "gu-guruyagittode"
+  category: "Engineer Vocab"
+
+- word: "single sign on"
+  meaning: "一度のログインで全社内アプリに入れる便利機能"
+  roma: "itidonoroguindezensyanai"
+  category: "Engineer Vocab"
+
+- word: "multi factor auth"
+  meaning: "パスワードとスマホ通知の二重で守る要塞"
+  roma: "pasuwa-dotosumahotuuti"
+  category: "Engineer Vocab"
+
+- word: "role based access"
+  meaning: "役職や権限に応じて閲覧できる画面を制限"
+  roma: "yakusyokuyakengen'niouzite"
+  category: "Engineer Vocab"
+
+- word: "least privilege rule"
+  meaning: "必要最低限の権限しか与えない鉄則"
+  roma: "hituyousaiteigennokengen"
+  category: "Engineer Vocab"
+
+- word: "zero trust security"
+  meaning: "社内ネットワークでも一切信用せず毎回厳格認証"
+  roma: "syanainettowa-kudemo"
+  category: "Engineer Vocab"
+
+- word: "vulnerability scan"
+  meaning: "既知の安全欠陥がシステムにないか自動捜索"
+  roma: "kitinoanzengkekkan"
+  category: "Engineer Vocab"
+
+- word: "penetration test"
+  meaning: "プロの専門家が実際に攻撃を仕掛けて弱点調査"
+  roma: "puronosenmonkaga"
+  category: "Engineer Vocab"
+
+- word: "audit logging"
+  meaning: "誰がいつ何を変更したかの改ざん不能な証拠記録"
+  roma: "daregaitsunanika"
+  category: "Engineer Vocab"
+
+- word: "data encryption at rest"
+  meaning: "ディスクに保存されているデータを丸ごと暗号化"
+  roma: "disukuniozonssareteiru"
+  category: "Engineer Vocab"
+
+- word: "data encryption in transit"
+  meaning: "ネットワーク通信経路を流れるデータを完全暗号化"
+  roma: "nettowa-kutuusinro"
+  category: "Engineer Vocab"
+
+- word: "backup retention policy"
+  meaning: "過去のバックアップを何日間保管するかの規定"
+  roma: "kakonobakkuappuwo"
+  category: "Engineer Vocab"
+
+- word: "recovery point objective"
+  meaning: "事故発生時に何分前のデータまでなら巻き戻せるか"
+  roma: "zikohasseizininanpunmae"
+  category: "Engineer Vocab"
+
+- word: "recovery time objective"
+  meaning: "システム停止から何時間で復旧させるかの目標"
+  roma: "sisutemuteisikarananzikan"
+  category: "Engineer Vocab"
+
+- word: "blue green deploy"
+  meaning: "新環境と旧環境を瞬時に切り替える無停止リリース"
+  roma: "sinkankyoutokyuukankyou"
+  category: "Engineer Vocab"
+
+- word: "canary release"
+  meaning: "全体の数パーセントの利用者だけに先行配信実験"
+  roma: "zentainonanpa-sentono"
+  category: "Engineer Vocab"
+
+- word: "feature flag toggle"
+  meaning: "画面からスイッチ一つで新機能のオンオフ切替"
+  roma: "gamenkarasuittiitotude"
+  category: "Engineer Vocab"
+
+- word: "ab testing experiment"
+  meaning: "2つのデザインを同時に出してどちらが人気か比較"
+  roma: "hutatunodezainwodouzi"
+  category: "Engineer Vocab"
+
+- word: "churn rate analysis"
+  meaning: "利用者がどのくらい解約してしまったかの離脱率"
+  roma: "riyousyagadonokuraikaiyaku"
+  category: "Engineer Vocab"
+
+- word: "customer lifetime value"
+  meaning: "1人の顧客が生涯に渡ってもたらす合計収益予測"
+  roma: "hitorinokokyakugasyougai"
+  category: "Engineer Vocab"
+
+- word: "daily active users"
+  meaning: "1日にサービスを訪れた純粋な利用者人数"
+  roma: "itinitinisa-bisuwo"
+  category: "Engineer Vocab"
+
+- word: "monthly active users"
+  meaning: "1ヶ月間に一度でも利用した利用者の総人数"
+  roma: "itikkagetukannniitidodemo"
+  category: "Engineer Vocab"
+
+- word: "conversion rate funnel"
+  meaning: "閲覧から購入や登録に至るまでの成約率の推移"
+  roma: "eturankarakounyuuyatouroku"
+  category: "Engineer Vocab"
+
+- word: "net promoter score"
+  meaning: "利用者がこの製品を他人に薦めたいと思う度合い"
+  roma: "riyousyagakonoseihinwo"
+  category: "Engineer Vocab"
+
+- word: "codebase refactor"
+  meaning: "機能は変えずに内部構造を美しく保守しやすく改善"
+  roma: "kinouhakayezunaibu"
+  category: "Engineer Vocab"
+
+- word: "legacy code migration"
+  meaning: "数十年前の古いシステムを最新の言語に作り替え"
+  roma: "suuzyuunennmaenohurui"
+  category: "Engineer Vocab"
+
+- word: "continuous monitoring"
+  meaning: "24時間システムの健全性を常に監視し続ける体制"
+  roma: "nizyuuyozikansisutemu"
+  category: "Engineer Vocab"
+
+- word: "root cause analysis"
+  meaning: "なぜそのバグが起きたかの真の根本原因を徹底究明"
+  roma: "nazesonobagugaokita"
+  category: "Engineer Vocab"
+
+- word: "post incident review"
+  meaning: "同じ事故を二度と起こさないための事後報告勉強会"
+  roma: "onazizikowonidotookosanai"
+  category: "Engineer Vocab"
+
+- word: "runbook automation"
+  meaning: "障害時の手順書をスクリプトにしてボタン一発復旧"
+  roma: "syougaizinotezyunsyowo"
+  category: "Engineer Vocab"
+
+- word: "infrastructure as code"
+  meaning: "サーバー構築の手順をプログラム言語で記述管理"
+  roma: "sa-ba-koutikunotezyunwo"
+  category: "Engineer Vocab"
+
+- word: "immutable infrastructure"
+  meaning: "稼働中のサーバーは直接いじらず丸ごと取り替える"
+  roma: "kadoutyuunosa-ba-hatyokusetu"
+  category: "Engineer Vocab"
+
+- word: "gitops deployment"
+  meaning: "Gitにプッシュするだけで本番インフラが自動更新"
+  roma: "gittonipussyu"
+  category: "Engineer Vocab"
+
+- word: "declarative configuration"
+  meaning: "手順ではなくあるべき理想の完成形を記述する方式"
+  roma: "tezyundewanakuarubeki"
+  category: "Engineer Vocab"
+
+- word: "imperative scripting"
+  meaning: "上から順に一行ずつ命令を並べて実行させる方式"
+  roma: "uekarazyunniitigyouzutu"
+  category: "Engineer Vocab"
+
+- word: "event driven trigger"
+  meaning: "ファイルが保存されたら自動で次の処理が動き出す"
+  roma: "fairugahozonsaretara"
+  category: "Engineer Vocab"
+
+- word: "webhook notification"
+  meaning: "イベントが起きた瞬間に外部URLへ即時通知"
+  roma: "ibentogaokitasunkanni"
+  category: "Engineer Vocab"
+
+- word: "schema migration"
+  meaning: "テーブルの列の追加や削除を安全に反映する手順"
+  roma: "te-burunoretuno tuika"
+  category: "Engineer Vocab"
+
+- word: "database rollback"
+  meaning: "更新に失敗した瞬間に直前の安全な状態へ復元"
+  roma: "kousinnisippaisita"
+  category: "Engineer Vocab"
+
+- word: "query optimization"
+  meaning: "重い検索命令を書き換えて一瞬で終わるよう改善"
+  roma: "omoikensakumeireiwo"
+  category: "Engineer Vocab"
+
+- word: "deadlock detection"
+  meaning: "互いに相手を待って固まっている処理を検知解放"
+  roma: "tagaini aitewomatte"
+  category: "Engineer Vocab"
+
+- word: "bulk insert operation"
+  meaning: "数万件のデータを一気に一発でデータベースに投入"
+  roma: "suumannkennomde-tawo"
+  category: "Engineer Vocab"
+
+- word: "pagination cursor"
+  meaning: "大量のデータを少しずつページに分けて表示する技"
+  roma: "tairyounode-tawo"
+  category: "Engineer Vocab"
+
+- word: "infinite scroll load"
+  meaning: "画面の一番下までスクロールすると次の束を自動読込"
+  roma: "gamennnoitiban"
+  category: "Engineer Vocab"
+
+- word: "lazy loading assets"
+  meaning: "画面に見えるまで重い画像の読み込みを後回しにする"
+  roma: "gamennimierumade"
+  category: "Engineer Vocab"
+
+- word: "tree shaking cleanup"
+  meaning: "使われていない不要なコードを自動で削ぎ落とす"
+  roma: "tukawareteinai"
+  category: "Engineer Vocab"
+
+- word: "bundle size minifier"
+  meaning: "プログラムを極限まで小さく圧縮して爆速ダウンロード"
+  roma: "puroguramuwo"
+  category: "Engineer Vocab"
+
+- word: "critical rendering path"
+  meaning: "利用者が画面を最初に見るまでの一瞬の最重要経路"
+  roma: "riyousyagagamenwo"
+  category: "Engineer Vocab"
+
+- word: "first contentful paint"
+  meaning: "ページを開いて最初に文字や画像が現れるまでの秒数"
+  roma: "pe-ziwohiraite"
+  category: "Engineer Vocab"
+
+- word: "largest contentful paint"
+  meaning: "画面で一番大きなメイン画像が表示されるまでの速さ"
+  roma: "gamendeitibanookina"
+  category: "Engineer Vocab"
+
+- word: "cumulative layout shift"
+  meaning: "読み込み中にボタンが勝手にズレて誤タップする不快度"
+  roma: "yomikomityuunibotan"
+  category: "Engineer Vocab"
+
+- word: "server side caching"
+  meaning: "計算結果をサーバーの記憶域に溜めてCPUを節約"
+  roma: "keisankekkawo"
+  category: "Engineer Vocab"
+
+- word: "client side caching"
+  meaning: "ブラウザが自前の引き出しに保存して通信をカット"
+  roma: "burauzagazimaeno"
+  category: "Engineer Vocab"
+
+- word: "service worker offline"
+  meaning: "電波が切れたオフライン状態でもアプリを動かす技術"
+  roma: "denpagakireta"
+  category: "Engineer Vocab"
+
+- word: "indexeddb storage"
+  meaning: "ブラウザの中に巨大なデータベースを丸ごと構築"
+  roma: "burauzanoni"
+  category: "Engineer Vocab"
+
+- word: "cross platform build"
+  meaning: "一つのコードからWindowsとMac両方のアプリを生成"
+  roma: "hitotunoko-dokara"
+  category: "Engineer Vocab"
+
+- word: "continuous learning ai"
+  meaning: "毎日の会話やフィードバックから成長し続けるAI"
+  roma: "mainitinokaiwakara"
+  category: "Engineer Vocab"
+
+- word: "pair programming flow"
+  meaning: "息の合った共同作業で最高峰のコードを創り上げる"
+  roma: "ikinnoattakyoudou"
+  category: "Engineer Vocab"
+
+- word: "antigravity typing complete"
+  meaning: "無重力タイピングマスター完全制覇達成"
+  roma: "muzyuuryokutaipingu"
+  category: "Engineer Vocab"
+
+# --- 【500語達成記念：Antigravityマスターキーワード】 ---
+- word: "chimpanzee project"
+  meaning: "チンパンプロジェクト作業場"
+  roma: "timpanpurozyekuto"
+  category: "Antigravity Master"
+
+- word: "deepmind advanced coding"
+  meaning: "グーグル先端エージェント知能"
+  roma: "sentane-zyentotinou"
+  category: "Antigravity Master"
+
+- word: "touch typing master"
+  meaning: "画面だけ見て打つ神業打鍵術"
+  roma: "gamendakemiteneutu"
+  category: "Antigravity Master"
+
+- word: "wasd gamer posture"
+  meaning: "左手シフト爆速のゲーマー構え"
+  roma: "hidaritesihutobakusoku"
+  category: "Antigravity Master"
+
+- word: "mechanical blue switch"
+  meaning: "心地よい青軸クリッキー打鍵音"
+  roma: "kokotiyoi aozikudaikennon"
+  category: "Antigravity Master"
+
+- word: "git commit and push"
+  meaning: "変更を記録して遠隔へ届ける"
+  roma: "henkouwokirokusite"
+  category: "Antigravity Master"
+
+- word: "pull request approved"
+  meaning: "仲間からの信頼と合流承認"
+  roma: "nakamakarano sinraitogouryuu"
+  category: "Antigravity Master"
+
+- word: "markdown meeting notes"
+  meaning: "素早く美しく残す最強議事録"
+  roma: "subayakuutukusikunokosu"
+  category: "Antigravity Master"
+
+- word: "persistent error highlight"
+  meaning: "次回正解まで赤く残る親切案内"
+  roma: "zikaiseikaimadeniakakunokoru"
+  category: "Antigravity Master"
+
+- word: "yaml word dictionary"
+  meaning: "誰でも自由に拡張できる単語帳"
+  roma: "dairedemoziyuunitango"
+  category: "Antigravity Master"

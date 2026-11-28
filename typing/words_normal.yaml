@@ -1,0 +1,104 @@
+# =================================================================
+# 通常英単語 タイピング辞書 (words_normal.yaml)
+# 基本的な英単語のタイピング練習用です。自由に単語を追加・編集できます！
+# =================================================================
+
+- word: "apple"
+  meaning: "りんご"
+  category: "果物"
+
+- word: "banana"
+  meaning: "バナナ"
+  category: "果物"
+
+- word: "cat"
+  meaning: "ねこ"
+  category: "動物"
+
+- word: "dog"
+  meaning: "いぬ"
+  category: "動物"
+
+- word: "elephant"
+  meaning: "ぞう"
+  category: "動物"
+
+- word: "flower"
+  meaning: "花"
+  category: "植物"
+
+- word: "guitar"
+  meaning: "ギター"
+  category: "楽器"
+
+- word: "happy"
+  meaning: "幸せな"
+  category: "感情"
+
+- word: "island"
+  meaning: "島"
+  category: "自然"
+
+- word: "jungle"
+  meaning: "密林"
+  category: "自然"
+
+- word: "keyboard"
+  meaning: "キーボード"
+  category: "機器"
+
+- word: "lemon"
+  meaning: "レモン"
+  category: "果物"
+
+- word: "mountain"
+  meaning: "山"
+  category: "自然"
+
+- word: "notebook"
+  meaning: "ノート"
+  category: "文房具"
+
+- word: "orange"
+  meaning: "オレンジ"
+  category: "果物"
+
+- word: "program"
+  meaning: "プログラム"
+  category: "IT"
+
+- word: "quiet"
+  meaning: "静かな"
+  category: "状態"
+
+- word: "rainbow"
+  meaning: "虹"
+  category: "自然"
+
+- word: "sunshine"
+  meaning: "日光"
+  category: "自然"
+
+- word: "tiger"
+  meaning: "トラ"
+  category: "動物"
+
+- word: "umbrella"
+  meaning: "傘"
+  category: "日用品"
+
+- word: "violet"
+  meaning: "スミレ"
+  category: "植物"
+
+- word: "window"
+  meaning: "窓"
+  category: "住居"
+
+- word: "yellow"
+  meaning: "黄色"
+  category: "色"
+
+- word: "zebra"
+  meaning: "シマウマ"
+  category: "動物"
